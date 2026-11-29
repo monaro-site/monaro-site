@@ -152,6 +152,10 @@ p { margin: 0; max-width: 68ch; text-wrap: pretty; }
 .next .race { font: 800 34px/1 var(--font-display); text-transform: uppercase; }
 .predict-link { display: block; font: 600 13px/1.3 var(--font-data); letter-spacing: .06em; text-transform: uppercase; text-decoration: none; color: #fff; background: #B3261E; padding: 12px 14px; border-radius: 3px; text-align: center; }
 .predict-link:hover { background: #9c2019; }
+.champ-banner { display: grid; gap: 4px; padding: 14px 16px; border-radius: 3px; background: linear-gradient(135deg, #1b3a8a, #0d1f4f); border-left: 4px solid #FFC72C; }
+.champ-banner .k { font: 600 11px/1.2 var(--font-data); letter-spacing: .14em; text-transform: uppercase; color: #FFC72C; }
+.champ-banner b { font: 800 30px/1 var(--font-display); text-transform: uppercase; color: #fff; }
+.champ-banner span:last-child { font: 500 12px/1.3 var(--font-data); color: #c9cbc6; }
 .wknd { margin-top: 28px; padding: 0; border: 1px solid rgba(255,255,255,.16); border-top: 3px solid var(--accent); border-radius: 4px; background: rgba(255,255,255,.03); }
 .wknd > .eyebrow { padding: 14px 20px; border-bottom: 1px solid rgba(255,255,255,.12); }
 .wknd .cols { display: grid; grid-template-columns: 1fr 1fr; }
@@ -567,16 +571,16 @@ footer .wrap { display: grid; gap: 8px; }
   <div class="wrap">
     <div class="hero-grid">
       <div>
-        <div class="eyebrow" style="color:#ff8a80">2026 Repco Supercars Championship · after Finals round two · Race 34</div>
-        <h1>Four go to<br><em>Adelaide</em></h1>
-        <p id="hero-lede">Brodie Kostecki won Saturday at Sandown and Matt Payne won Sunday from pole, holding off Anton De Pasquale by 0.7 seconds. Broc Feeney and Chaz Mostert, level on points, take the other two Grand Final places. De Pasquale, Cam Waters and Will Brown are out. The points reset for Adelaide, where Payne starts 30 points clear of Kostecki and <a href="/predictor/">my predictor</a> makes him 71% favourite for the title.</p>
+        <div class="eyebrow" style="color:#ff8a80">2026 Repco Supercars Championship · Grand Final · Race 37</div>
+        <h1>Feeney is<br><em>champion</em></h1>
+        <p id="hero-lede">Broc Feeney won both 250 km races in Adelaide to take the 2026 title by 43 points from Matt Payne. He started Sunday 23 points behind, won from pole, and Payne could only fight back to 10th after breaking a damper on the opening lap. Brodie Kostecki, one point off the lead going in, retired with a clutch failure. Grove Racing won the teams' championship. <a href="#adelaide">Read the Grand Final report →</a></p>
       </div>
       <div class="next" aria-live="polite">
-        <div class="eyebrow">Next up · Round 14 · Grand Final</div>
-        <div class="race">Adelaide</div>
-        <div class="mono small" style="color:#c9cbc6">Adelaide Street Circuit · 26–29 November · 3 races</div>
-        <div class="countdown" id="countdown"></div>
-        <a class="predict-link" href="/predictor/">Who wins the title? My Finals predictor →</a>
+        <div class="eyebrow">Next up · Off-season</div>
+        <div class="race">2027</div>
+        <div class="mono small" style="color:#c9cbc6">Round 1 · Sydney Motorsport Park · 26–28 February</div>
+        <div class="champ-banner" id="champ-banner"><span class="k">2026 champion</span><b>Broc Feeney</b><span>#88 · Triple Eight · 5,388 pts · 9 wins</span></div>
+        <a class="predict-link" href="/predictor/">How the predictor called it →</a>
       </div>
     </div>
     <section class="wknd" id="wknd" aria-live="polite" hidden></section>
@@ -599,7 +603,7 @@ footer .wrap { display: grid; gap: 8px; }
     <div class="phases">
       <div class="phase"><b>Sprint Cup</b><span>Rounds 1–9 · Feb–Aug · won by Broc Feeney</span></div>
       <div class="phase"><b>Enduro Cup</b><span>Rounds 10–11 · The Bend, Bathurst · won by Will Brown</span></div>
-      <div class="phase now"><b>Finals</b><span>Rounds 12–14 · Gold Coast, Sandown, Adelaide</span></div>
+      <div class="phase now"><b>Finals</b><span>Rounds 12–14 · Gold Coast, Sandown, Adelaide · won by Broc Feeney, the 2026 champion</span></div>
     </div>
     <div class="cal" id="cal"></div>
     <div class="cal27" id="cal27"></div>
@@ -621,9 +625,9 @@ footer .wrap { display: grid; gap: 8px; }
 <section id="stats">
   <div class="wrap">
     <div class="section-head">
-      <div class="eyebrow">Season to date</div>
-      <h2>Who's rising, who's falling</h2>
-      <p>Championship position after every round, the points table after Bathurst, and who has been winning.</p>
+      <div class="eyebrow">The 2026 season</div>
+      <h2>How the 2026 title was won</h2>
+      <p>Championship position after every round, the final points table, and who won what across all 37 races.</p>
       <p><a href="/predictor/" style="color:var(--accent);font-weight:600">Finals predictor: who wins the title? →</a></p>
     </div>
     <div class="tiles" id="tiles" style="margin-bottom:16px"></div>
@@ -641,8 +645,8 @@ footer .wrap { display: grid; gap: 8px; }
         </details>
       </div>
       <div class="panel w6">
-        <h3>Finals points after Sandown</h3>
-        <p class="sub">The seven semi-finalists after Races 33 and 34, on the 4,000 they restarted on plus their bonus and Sandown points. Bars show points above 4,000. The top four go to Adelaide, where the points reset to 5,000 plus a new bonus.</p>
+        <h3>Grand Final points</h3>
+        <p class="sub">The final four after Races 35 to 37, on the 5,000 they restarted on plus their Sandown bonus and Adelaide points (rule D14.4.3). Bars show points above 5,000.</p>
         <div class="bars" id="points-bars"></div>
       </div>
       <div class="panel w6">
@@ -652,7 +656,7 @@ footer .wrap { display: grid; gap: 8px; }
       </div>
       <div class="panel w6">
         <h3>Team performance</h3>
-        <p class="sub">The official teams' championship after Sandown, with race wins. Team points don't reset for the Finals. Walkinshaw TWG lost 50 points and Blanchard 30 for Race 32 refuelling breaches at the Gold Coast. Each team runs two cars. Jackson Walls and Macauley Jones are single-car entries, so they score as teams of their own.</p>
+        <p class="sub">The official final teams' championship, with race wins: Grove Racing are the 2026 teams' champions, 218 points clear of Triple Eight. Team points don't reset for the Finals. Walkinshaw TWG lost 50 points and Blanchard 30 for Race 32 refuelling breaches at the Gold Coast. Each team runs two cars. Jackson Walls and Macauley Jones are single-car entries, so they score as teams of their own.</p>
         <div class="tbl-wrap" id="teams"></div>
       </div>
       <div class="panel w6">
@@ -663,7 +667,7 @@ footer .wrap { display: grid; gap: 8px; }
       <div class="panel w12">
         <h3>Full standings</h3>
         <div class="tbl-wrap" id="standings"></div>
-        <p class="sub" style="margin-top:8px">The top seven are the Sandown semi-finalists, on the 4,000 they restarted on plus their bonus and Sandown points; the first dashed line is the cut for Adelaide. Eighth to tenth went out at the Gold Coast and are on 3,000 plus their Gold Coast and Sandown points (my sums). The other 14 carry on with their regular points, including all four Finals races.</p>
+        <p class="sub" style="margin-top:8px">Final standings. The top four are the Grand Finalists, on 5,000 plus their Sandown bonus and Adelaide points. Fifth to seventh went out at Sandown and are on their Sandown total plus Adelaide points, and eighth to tenth went out at the Gold Coast and are on 3,000 plus their Gold Coast, Sandown and Adelaide points (my sums). The other 14 carry on with their regular points, including all seven Finals races.</p>
       </div>
     </div>
   </div>
@@ -811,7 +815,7 @@ footer .wrap { display: grid; gap: 8px; }
     <div>Privacy: <a href="/privacy/">what this site collects and why</a>. No ads, no selling your details.</div>
     <div class="ft-follow">Follow us: <a class="ft-ico" href="https://www.instagram.com/monarocouk/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a> <a class="ft-ico" href="https://www.facebook.com/monarocouk" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.4c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.3H7.4V14h2.7v8z"/></svg></a></div>
     <div>Get the app: on your phone, open this site and choose <b>Add to Home Screen</b> (iPhone: the Share button; Android: the ⋮ menu, then Install).</div>
-    <div>Results, standings and team points from <a href="https://www.supercars.com/results/2026/supercars" target="_blank" rel="noopener">supercars.com</a>. Each round lists the reports its commentary draws on. All commentary is written for this site. Updated 8 November 2026, after round 13.</div>
+    <div>Results, standings and team points from <a href="https://www.supercars.com/results/2026/supercars" target="_blank" rel="noopener">supercars.com</a>. Each round lists the reports its commentary draws on. All commentary is written for this site. Updated 29 November 2026, after the Grand Final.</div>
   </div>
 </footer>
 
@@ -986,9 +990,24 @@ const R = [
   ],
   src:[["Supercars.com: Practice 1 results","https://www.supercars.com/results/2026/2026-sandown/P7"],["Supercars.com: Practice 2 results","https://www.supercars.com/results/2026/2026-sandown/P8"],["Speedcafe: Sandown practice","https://speedcafe.com/supercars-news-2026-sandown-500-practice-results-matt-payne-fastest-chaz-mostert-issues-explained/"],["V8 Sleuth: Payne paces practice","https://www.v8sleuth.com.au/payne-paces-practice-at-sandown-supercars-semi-finals/"],["Speedcafe: 2023 all-Camaro top eight","https://speedcafe.com/kostecki-heads-all-camaro-top-eight-in-sandown-500-practice-3/"],["2026 Sandown Supplementary Regulations (timetable)",""]],
  }},
- {r:14,name:"Adelaide Grand Final",short:"Adelaide",circuit:"Adelaide Street Circuit",loc:"Adelaide, SA",dates:"26–29 Nov",next:true,races:[{n:35},{n:36},{n:37}],c:["The Grand Final. Four drivers, three races, and the champion is crowned on the streets of Adelaide.","The four are Payne, Kostecki, Feeney and Mostert. Each starts on 5,000 points plus a bonus for their Sandown finish: Payne 5,150, Kostecki 5,120, Feeney 5,096 and Mostert 5,078. Race 35 (100 km) is Fri 27 Nov at 5:50am GMT (4:20pm ACDT). Race 36 is Sat 28 Nov at 4:50am GMT (3:20pm ACDT) and Race 37 Sun 29 Nov at 4:45am GMT (3:15pm ACDT), both 250 km."]},
+ {r:14,name:"Adelaide Grand Final",short:"Adelaide",circuit:"Adelaide Street Circuit",loc:"Adelaide, SA",dates:"26–29 Nov",done:true,
+  races:[{n:35,p:"Wood",
+   full:["Kostecki","Wood","Feeney","Payne","Hughes","Allen","LeBrocq","Stewart","Ojeda","DePasquale","Brown","Jones","Reynolds","Waters","Cameron","Walls","Heimgartner","Hill","Randle"],dnf:["Golding (NC)","Bates (NC)","Mostert (NC)","Gray (NC)","Murray (NC)"],
+   note:"32 laps (100 km). Kostecki took the lead at the lap 10 pit stops under the second safety car. Winning margin 2.68s."},
+  {n:36,p:"Feeney",
+   full:["Feeney","Kostecki","Waters","Payne","Allen","Wood","Hughes","Ojeda","DePasquale","Reynolds","Murray","Bates","Heimgartner","Gray","Jones","Hill","Randle","LeBrocq","Walls"],dnf:["Stewart (NC)","Brown (NC)","Mostert (NC)","Cameron (NC)","Golding (DNS)"],
+   note:"78 laps (250 km), two safety cars (the Mostert and Cameron crash on lap 1, Brown in the Turn 8 wall). Winning margin 1.72s. Ojeda was classified 8th after a five-second track-limits penalty."},
+  {n:37,p:"Feeney",
+   full:["Feeney","Allen","Murray","Waters","Heimgartner","Hill","Randle","Wood","Ojeda","Payne","Bates","Mostert","Stewart"],dnf:["Brown (NC)","Reynolds (NC)","DePasquale (NC)","Gray (NC)","Kostecki (NC)","LeBrocq (NC)","Walls (NC)","Jones (NC)","Golding (NC)","Hughes (NC)","Cameron (DNS)"],
+   note:"78 laps (250 km), three safety cars and only 13 classified finishers. Winning margin 3.42s. Kostecki had a 15-second penalty for contact with Stewart before he retired; Payne served a five-second penalty for contact with Brown."}],
+  c:["Broc Feeney is the 2026 Supercars champion. He came to Adelaide third of the four Grand Finalists, 54 points behind Matt Payne, and left 43 points clear after winning both 250 km races, each from pole. He finished on 5,388 points to Payne's 5,345, with Brodie Kostecki third on 5,285 and Chaz Mostert fourth on 5,128.",
+     "Friday's 100 km Race 35 was a scrappy opener. Ryan Wood started from pole, but Kostecki took the lead at the lap 10 pit stops under the second safety car and won by 2.7 seconds, with Wood second and Feeney third. Payne and Mostert clashed at Turn 9 on lap 8, which dropped Payne to 14th; he recovered to 4th. Mostert hit the tyre bundle two laps later and retired with broken left-front suspension. That left Payne 19 points ahead of Kostecki, with Feeney 51 back and Mostert's title hopes nearly gone.",
+     "Saturday's Race 36 ended Mostert's season on the first lap. He tangled with Jobe Stewart, and the damage sent him and Aaron Cameron into the wall, bringing out a long safety car. Feeney led away from pole, but a second safety car, for Will Brown hitting the wall at Turn 8, caught out the leaders who stayed out, and Feeney, Payne and Kostecki all had to fight back through the field. Feeney won by 1.7 seconds from Kostecki, with Cam Waters third and Payne fourth, so Payne went into Sunday one point ahead of Kostecki and 23 ahead of Feeney.",
+     "Sunday's Race 37 was a race of attrition: a pile-up on the first lap, three safety cars, and only 13 classified finishers. Payne broke a front damper on lap 1, lost a lap in the pits for repairs, got back on the lead lap and later served a five-second penalty for contact with Brown. Kostecki had already taken a 15-second penalty for hitting Stewart when his clutch failed and he crashed at Turn 11 around lap 27. Feeney, who needed to win with neither rival on the podium, did exactly that, leading from pole and beating Kai Allen by 3.4 seconds. Cooper Murray was third. Payne finished 10th.",
+     "Grove Racing won the teams' championship on 5,473 points, 218 clear of Triple Eight, with Tickford third. Payne's title slipped away in the final race, but Allen's second place on Sunday rounded off a strong weekend for the team.",
+     "<b>The season in short.</b> Thirty-seven races, 14 rounds and 10 different winners. Kostecki won the most races (10), Feeney 9 and Payne 6, and Payne took the most poles (10). Ford won 30 of the 37 races and had the manufacturers' title sewn up by Perth. Feeney won the Sprint Cup and Brown the Enduro Cup at Bathurst, and the Finals came down to the last race of the year. Off-season coverage starts with the Bathurst 12 Hour in February, and the 2027 calendar is below."]},
 ];
-const SRC = {"1": [["Supercars.com: Sydney winners and losers", "https://www.supercars.com/news/supercars-news-2026-winners-and-losers-2026-dunlop-sydney-500-broc-feeney-will-brown-kostecki"], ["Pit Debrief: Sydney 500 round-up", "https://www.pitdebrief.com/post/supercars-round-1-sydney-500-feeney-leads-standings-after-two-wins/"], ["Wikipedia: 2026 Supercars Championship", "https://en.wikipedia.org/wiki/2026_Supercars_Championship"]], "2": [["Supercars.com: Melbourne finals standings", "https://www.supercars.com/news/supercars-news-2026-finals-standings-winners-and-losers-brodie-kostecki-soars-luckless-cameron-bates-sink"], ["Wikipedia: 2026 Supercars Championship", "https://en.wikipedia.org/wiki/2026_Supercars_Championship"]], "3": [["Supercars.com: Taupō finals standings", "https://www.supercars.com/news/supercars-news-2026-finals-standings-winners-and-losers-taupo-walkinshaw-twg-will-brown-surge-tickford-stumble"], ["Wikipedia: 2026 Supercars Championship", "https://en.wikipedia.org/wiki/2026_Supercars_Championship"]], "4": [["Supercars.com: Christchurch finals standings", "https://www.supercars.com/news/supercars-news-2026-finals-standings-winners-and-losers-christchurch-broc-feeney-chaz-mostert-kai-allen"], ["Supercars.com: Wood's Christchurch failure", "https://www.supercars.com/news/supercars-news-2026-ryan-wood-christchurch-heartbreaking-failure-toyota-jason-richards-trophy-finale"]], "5": [["Supercars.com: Tasmania finals standings", "https://www.supercars.com/news/supercars-news-2026-finals-standings-winners-and-losers-tasmania-broc-feeney-andre-heimgartner-chaz-mostert"], ["Wikipedia: 2026 Supercars Championship", "https://en.wikipedia.org/wiki/2026_Supercars_Championship"]], "6": [["Supercars.com: Darwin finals standings", "https://www.supercars.com/news/supercars-news-2026-finals-standings-winners-and-losers-darwin-chaz-mostert-cam-waters-thomas-randle"], ["Wikipedia: 2026 Supercars Championship", "https://en.wikipedia.org/wiki/2026_Supercars_Championship"]], "7": [["Speedcafe: Race 20 report", "https://speedcafe.com/supercars-news-2026-townsville-500-race-1-results-friday-cameron-waters-win-video-highlights-comments-reaction/"], ["Supercars.com: Race 21 report", "https://www.supercars.com/news/supercars-news-2026-race-21-report-matt-payne-win-dominant-results-ryan-wood-kai-allen-clash-video-sprint-cup"], ["Supercars.com: Race 22 report", "https://www.supercars.com/news/supercars-news-2026-townsville-race-22-report-brodie-kostecki-win-comeback-results-ford-dick-johnson-racing"], ["Supercars.com: Townsville finals standings", "https://www.supercars.com/news/supercars-news-2026-townsville-finals-winners-and-losers-james-golding-andre-heimgartner-chaz-mostert"], ["Supercars.com: Race 22 qualifying (Waters pole)", "https://www.supercars.com/news/supercars-news-2026-townsville-race-22-qualifying-report-cam-waters-pole-shootout-will-brown-furious-results"]], "8": [["Supercars.com: Race 23 report", "https://www.supercars.com/news/supercars-news-2026-perth-race-23-report-matt-payne-win-results-chaos-controversy-brodie-kostecki-collision-video"], ["Supercars.com: Race 24 report", "https://www.supercars.com/news/supercars-news-2026-perth-race-24-report-broc-feeney-drought-breaking-win-overtake-matt-payne-triple-eight-results"], ["Team 18: Perth report", "https://team18.com.au/portfolio/de-pasquale-leads-perth-podium-breakthrough/"], ["Supercars.com: Perth finals standings", "https://www.supercars.com/news/supercars-news-2026-finals-standings-winners-and-losers-perth-chaz-mostert-brodie-kostecki"], ["Pit Debrief: Race 23 (Payne pole)", "https://www.pitdebrief.com/post/supercars-2026-perth-race-23-results-and-report/"], ["Supercars.com: Feeney's Perth finale pole", "https://www.supercars.com/news/supercars-news-2026-perth-race-25-qualifying-report-broc-feeney-pole-record-broken-top-ten-shootout-results-margins"]], "9": [["Supercars.com: Race 27 report", "https://www.supercars.com/news/supercars-news-2026-race-27-report-ipswich-will-brown-win-drought-broken-triple-eight-red-bull-results-ford"], ["Talk Motorsport: Saturday at Ipswich", "https://talkmotorsport.co.nz/v8/browns-year-long-drought-ends-at-wild-saturday-ipswich-sprint/"], ["Velocity News: Race 28 and the Sprint Cup", "https://www.velocitynews.co.nz/payne-suffers-sprint-cup-heartbreak-as-feeney-claims-title-in-ipswich-finale/"], ["Supercars.com: Ipswich finals standings", "https://www.supercars.com/news/supercars-news-2026-finals-winners-and-losers-ipswich-broc-feeney-matt-payne-qualified"], ["Talk Motorsport: Payne's Ipswich double pole", "https://talkmotorsport.co.nz/v8/payne-pulls-off-ipswich-double-pole-in-ipswich-brown-back-in-the-mix/"]], "10": [["Supercars.com: Bend 500 report", "https://www.supercars.com/news/supercars-news-2026-bend-500-race-report-chaz-mostert-fabian-coulthard-win-toyota-fairytale-results-video"], ["Wikipedia: 2026 The Bend 500", "https://en.wikipedia.org/wiki/2026_The_Bend_500"], ["V8 Sleuth: Finals situation before Bathurst", "https://www.v8sleuth.com.au/the-supercars-finals-situation-heading-into-bathurst-1000/"]], "11": [["Supercars.com: Bathurst 1000 race report", "https://www.supercars.com/news/supercars-news-2026-bathurst-1000-race-report-brodie-kostecki-todd-hazelwood-last-lap-victory-drama-djr-ford"], ["Supercars.com: Finals field locked in", "https://www.supercars.com/news/supercars-news-2026-finals-drivers-field-bathurst-1000-qualified-set-payne-feeney-kostecki-brown"], ["Speedcafe: Bathurst 1000 report", "https://speedcafe.com/supercars-news-2026-bathurst-1000-results-report-brodie-kostecki-todd-hazelwood-win-dick-johnson-racing-comments-reaction/"], ["Auto Action: Bathurst 1000 results", "https://autoaction.com.au/2026/10/11/bathurst-1000-2026-results-kostecki-hazelwood"], ["Supercars.com: official Race 30 classification", "https://www.supercars.com/results/2026/2026-bathurst-1000/R17"], ["V8 Sleuth: Enduro Cup standings", "https://www.v8sleuth.com.au/enduro-cup-standings-brown-scoops-up-bonus-points/"]], "12": [["Supercars.com: Walkinshaw TWG penalties impact teams' championship", "https://www.supercars.com/news/supercars-news-2026-walkinshaw-twg-racing-penalty-points-breach-gold-coast-500-teams-championship"], ["V8 Sleuth: Walkinshaw TWG, Blanchard docked points", "https://www.v8sleuth.com.au/walkinshaw-twg-blanchard-racing-team-docked-points/"], ["Supercars.com: Race 31 report", "https://www.supercars.com/news/supercars-news-2026-gold-coast-500-race-31-report-chaz-mostert-win-toyota-finals-ticket-rain-incidents-results"], ["V8 Sleuth: Mostert masters Gold Coast", "https://www.v8sleuth.com.au/mostert-masters-gold-coast-to-book-semi-finals-spot/"], ["Supercars.com: Race 32 report", "https://www.supercars.com/news/supercars-news-2026-gold-coast-500-race-32-report-broc-feeney-home-win-finals-drama-battles-red-bull-ampol-racing"], ["V8 Sleuth: Feeney wins, De Pasquale dodges bullet", "https://www.v8sleuth.com.au/feeney-wins-de-pasquale-dodges-bullet/"], ["Supercars.com: Wood eliminated despite swap", "https://www.supercars.com/news/supercars-news-2026-ryan-wood-eliminated-walkinshaw-twg-team-orders-swap-camaro-stops-fuel"], ["Speedcafe: Feeney wins Gold Coast finale", "https://speedcafe.com/supercars-news-2026-gold-coast-500-sunday-race-2-results-broc-feeney-win-video-highlights-finals-series-controversy/"], ["Supercars.com: 2026 race formats", "https://www.supercars.com/news/supercars-news-2026-race-formats-announced-season-sprint-cup-enduro-finals"], ["Supercars.com: Murray in, Fraser out", "https://www.supercars.com/news/supercars-news-2026-declan-fraser-cooper-murray-jarrod-hughes-premiair-erebus-driver-market-silly-season"], ["Supercars.com: PremiAir swings car number change for Murray", "https://www.supercars.com/news/supercars-news-2026-cooper-murray-premiair-racing-number-change-explained"], ["V8 Sleuth: Hughes ready for solo debut", "https://www.v8sleuth.com.au/hughes-reacts-to-sudden-solo-supercars-shot/"]], "13": [["Supercars.com: Race 33 report", "https://www.supercars.com/news/supercars-news-2026-sandown-500-race-report-brodie-kostecki-will-brown-broc-feeney-penalty-incident"], ["V8 Sleuth: Race 33 results", "https://www.v8sleuth.com.au/kostecki-wins-his-way-into-adelaide-triple-eight-sinks/"], ["Speedcafe: Sunday qualifying", "https://speedcafe.com/supercars-news-2026-sandown-500-sunday-qualifying-results-payne-fastest-brown-waters-comments-reaction/"], ["Speedcafe: Sunday Shootout", "https://speedcafe.com/supercars-news-2026-sandown-500-sunday-top-10-shootout-results-payne-fastest-reaction-comments/"], ["Supercars.com: Race 34 report", "https://www.supercars.com/news/supercars-news-2026-sandown-500-sunday-race-report-matt-payne-wins-tense-finish-thriller-finals-top-four-set"], ["Speedcafe: Race 34 report", "https://speedcafe.com/supercars-news-2026-sandown-500-race-2-results-matt-payne-wins-anton-de-pasquale-second-comments-reaction-video-highlights/"], ["V8 Sleuth: Race 34 results", "https://www.v8sleuth.com.au/payne-supreme-at-sandown-as-feeney-mostert-advance/"], ["Supercars.com: Grand Final field set", "https://www.supercars.com/news/supercars-news-2026-finals-sandown-500-points-standings-drivers-adelaide-grand-final"], ["Supercars.com: teams standings", "https://www.supercars.com/standings/2026/supercars/teams"], ["Sandown Further Supplementary Regulations (D14.1.5.1)", ""]], "14": [["Supercars.com: 2026 race formats", "https://www.supercars.com/news/supercars-news-2026-race-formats-announced-season-sprint-cup-enduro-finals"]]};
+const SRC = {"14": [["V8 Sleuth: Kostecki wins Adelaide opener", "https://www.v8sleuth.com.au/kostecki-wins-another-50000-in-crazy-adelaide-opener/"], ["Speedcafe: Race 35", "https://speedcafe.com/supercars-news-2026-adelaide-grand-final-friday-race-results-brodie-kostecki-wins-video-highlights-comments-reaction/"], ["Supercars.com: Race 36 report", "https://www.supercars.com/news/supercars-news-2026-adelaide-saturday-race-report-broc-feeney-win-action-crash-video-grand-final-down-to-the-wire"], ["V8 Sleuth: Feeney wins Race 36", "https://www.v8sleuth.com.au/feeney-wins-adelaide-thriller-to-force-gripping-decider/"], ["Supercars.com: Race 37 report", "https://www.supercars.com/news/supercars-news-2026-adelaide-grand-final-sunday-race-report-broc-feeney-win-champion-crash-video"], ["V8 Sleuth: Feeney snatches the title", "https://www.v8sleuth.com.au/feeney-wins-adelaide-crash-fest-to-snatch-championship/"], ["Speedcafe: Feeney wins the title", "https://speedcafe.com/supercars-news-2026-adelaide-grand-final-sunday-race-result-broc-feeney-wins-championship-comments-reaction/"], ["Supercars.com: final standings", "https://www.supercars.com/news/supercars-news-2026-final-championship-standings-broc-feeney-crowned-champion-points-gaps-adelaide-grand-final"], ["Supercars.com: teams' standings", "https://www.supercars.com/standings/2026/supercars/teams"]], "1": [["Supercars.com: Sydney winners and losers", "https://www.supercars.com/news/supercars-news-2026-winners-and-losers-2026-dunlop-sydney-500-broc-feeney-will-brown-kostecki"], ["Pit Debrief: Sydney 500 round-up", "https://www.pitdebrief.com/post/supercars-round-1-sydney-500-feeney-leads-standings-after-two-wins/"], ["Wikipedia: 2026 Supercars Championship", "https://en.wikipedia.org/wiki/2026_Supercars_Championship"]], "2": [["Supercars.com: Melbourne finals standings", "https://www.supercars.com/news/supercars-news-2026-finals-standings-winners-and-losers-brodie-kostecki-soars-luckless-cameron-bates-sink"], ["Wikipedia: 2026 Supercars Championship", "https://en.wikipedia.org/wiki/2026_Supercars_Championship"]], "3": [["Supercars.com: Taupō finals standings", "https://www.supercars.com/news/supercars-news-2026-finals-standings-winners-and-losers-taupo-walkinshaw-twg-will-brown-surge-tickford-stumble"], ["Wikipedia: 2026 Supercars Championship", "https://en.wikipedia.org/wiki/2026_Supercars_Championship"]], "4": [["Supercars.com: Christchurch finals standings", "https://www.supercars.com/news/supercars-news-2026-finals-standings-winners-and-losers-christchurch-broc-feeney-chaz-mostert-kai-allen"], ["Supercars.com: Wood's Christchurch failure", "https://www.supercars.com/news/supercars-news-2026-ryan-wood-christchurch-heartbreaking-failure-toyota-jason-richards-trophy-finale"]], "5": [["Supercars.com: Tasmania finals standings", "https://www.supercars.com/news/supercars-news-2026-finals-standings-winners-and-losers-tasmania-broc-feeney-andre-heimgartner-chaz-mostert"], ["Wikipedia: 2026 Supercars Championship", "https://en.wikipedia.org/wiki/2026_Supercars_Championship"]], "6": [["Supercars.com: Darwin finals standings", "https://www.supercars.com/news/supercars-news-2026-finals-standings-winners-and-losers-darwin-chaz-mostert-cam-waters-thomas-randle"], ["Wikipedia: 2026 Supercars Championship", "https://en.wikipedia.org/wiki/2026_Supercars_Championship"]], "7": [["Speedcafe: Race 20 report", "https://speedcafe.com/supercars-news-2026-townsville-500-race-1-results-friday-cameron-waters-win-video-highlights-comments-reaction/"], ["Supercars.com: Race 21 report", "https://www.supercars.com/news/supercars-news-2026-race-21-report-matt-payne-win-dominant-results-ryan-wood-kai-allen-clash-video-sprint-cup"], ["Supercars.com: Race 22 report", "https://www.supercars.com/news/supercars-news-2026-townsville-race-22-report-brodie-kostecki-win-comeback-results-ford-dick-johnson-racing"], ["Supercars.com: Townsville finals standings", "https://www.supercars.com/news/supercars-news-2026-townsville-finals-winners-and-losers-james-golding-andre-heimgartner-chaz-mostert"], ["Supercars.com: Race 22 qualifying (Waters pole)", "https://www.supercars.com/news/supercars-news-2026-townsville-race-22-qualifying-report-cam-waters-pole-shootout-will-brown-furious-results"]], "8": [["Supercars.com: Race 23 report", "https://www.supercars.com/news/supercars-news-2026-perth-race-23-report-matt-payne-win-results-chaos-controversy-brodie-kostecki-collision-video"], ["Supercars.com: Race 24 report", "https://www.supercars.com/news/supercars-news-2026-perth-race-24-report-broc-feeney-drought-breaking-win-overtake-matt-payne-triple-eight-results"], ["Team 18: Perth report", "https://team18.com.au/portfolio/de-pasquale-leads-perth-podium-breakthrough/"], ["Supercars.com: Perth finals standings", "https://www.supercars.com/news/supercars-news-2026-finals-standings-winners-and-losers-perth-chaz-mostert-brodie-kostecki"], ["Pit Debrief: Race 23 (Payne pole)", "https://www.pitdebrief.com/post/supercars-2026-perth-race-23-results-and-report/"], ["Supercars.com: Feeney's Perth finale pole", "https://www.supercars.com/news/supercars-news-2026-perth-race-25-qualifying-report-broc-feeney-pole-record-broken-top-ten-shootout-results-margins"]], "9": [["Supercars.com: Race 27 report", "https://www.supercars.com/news/supercars-news-2026-race-27-report-ipswich-will-brown-win-drought-broken-triple-eight-red-bull-results-ford"], ["Talk Motorsport: Saturday at Ipswich", "https://talkmotorsport.co.nz/v8/browns-year-long-drought-ends-at-wild-saturday-ipswich-sprint/"], ["Velocity News: Race 28 and the Sprint Cup", "https://www.velocitynews.co.nz/payne-suffers-sprint-cup-heartbreak-as-feeney-claims-title-in-ipswich-finale/"], ["Supercars.com: Ipswich finals standings", "https://www.supercars.com/news/supercars-news-2026-finals-winners-and-losers-ipswich-broc-feeney-matt-payne-qualified"], ["Talk Motorsport: Payne's Ipswich double pole", "https://talkmotorsport.co.nz/v8/payne-pulls-off-ipswich-double-pole-in-ipswich-brown-back-in-the-mix/"]], "10": [["Supercars.com: Bend 500 report", "https://www.supercars.com/news/supercars-news-2026-bend-500-race-report-chaz-mostert-fabian-coulthard-win-toyota-fairytale-results-video"], ["Wikipedia: 2026 The Bend 500", "https://en.wikipedia.org/wiki/2026_The_Bend_500"], ["V8 Sleuth: Finals situation before Bathurst", "https://www.v8sleuth.com.au/the-supercars-finals-situation-heading-into-bathurst-1000/"]], "11": [["Supercars.com: Bathurst 1000 race report", "https://www.supercars.com/news/supercars-news-2026-bathurst-1000-race-report-brodie-kostecki-todd-hazelwood-last-lap-victory-drama-djr-ford"], ["Supercars.com: Finals field locked in", "https://www.supercars.com/news/supercars-news-2026-finals-drivers-field-bathurst-1000-qualified-set-payne-feeney-kostecki-brown"], ["Speedcafe: Bathurst 1000 report", "https://speedcafe.com/supercars-news-2026-bathurst-1000-results-report-brodie-kostecki-todd-hazelwood-win-dick-johnson-racing-comments-reaction/"], ["Auto Action: Bathurst 1000 results", "https://autoaction.com.au/2026/10/11/bathurst-1000-2026-results-kostecki-hazelwood"], ["Supercars.com: official Race 30 classification", "https://www.supercars.com/results/2026/2026-bathurst-1000/R17"], ["V8 Sleuth: Enduro Cup standings", "https://www.v8sleuth.com.au/enduro-cup-standings-brown-scoops-up-bonus-points/"]], "12": [["Supercars.com: Walkinshaw TWG penalties impact teams' championship", "https://www.supercars.com/news/supercars-news-2026-walkinshaw-twg-racing-penalty-points-breach-gold-coast-500-teams-championship"], ["V8 Sleuth: Walkinshaw TWG, Blanchard docked points", "https://www.v8sleuth.com.au/walkinshaw-twg-blanchard-racing-team-docked-points/"], ["Supercars.com: Race 31 report", "https://www.supercars.com/news/supercars-news-2026-gold-coast-500-race-31-report-chaz-mostert-win-toyota-finals-ticket-rain-incidents-results"], ["V8 Sleuth: Mostert masters Gold Coast", "https://www.v8sleuth.com.au/mostert-masters-gold-coast-to-book-semi-finals-spot/"], ["Supercars.com: Race 32 report", "https://www.supercars.com/news/supercars-news-2026-gold-coast-500-race-32-report-broc-feeney-home-win-finals-drama-battles-red-bull-ampol-racing"], ["V8 Sleuth: Feeney wins, De Pasquale dodges bullet", "https://www.v8sleuth.com.au/feeney-wins-de-pasquale-dodges-bullet/"], ["Supercars.com: Wood eliminated despite swap", "https://www.supercars.com/news/supercars-news-2026-ryan-wood-eliminated-walkinshaw-twg-team-orders-swap-camaro-stops-fuel"], ["Speedcafe: Feeney wins Gold Coast finale", "https://speedcafe.com/supercars-news-2026-gold-coast-500-sunday-race-2-results-broc-feeney-win-video-highlights-finals-series-controversy/"], ["Supercars.com: 2026 race formats", "https://www.supercars.com/news/supercars-news-2026-race-formats-announced-season-sprint-cup-enduro-finals"], ["Supercars.com: Murray in, Fraser out", "https://www.supercars.com/news/supercars-news-2026-declan-fraser-cooper-murray-jarrod-hughes-premiair-erebus-driver-market-silly-season"], ["Supercars.com: PremiAir swings car number change for Murray", "https://www.supercars.com/news/supercars-news-2026-cooper-murray-premiair-racing-number-change-explained"], ["V8 Sleuth: Hughes ready for solo debut", "https://www.v8sleuth.com.au/hughes-reacts-to-sudden-solo-supercars-shot/"]], "13": [["Supercars.com: Race 33 report", "https://www.supercars.com/news/supercars-news-2026-sandown-500-race-report-brodie-kostecki-will-brown-broc-feeney-penalty-incident"], ["V8 Sleuth: Race 33 results", "https://www.v8sleuth.com.au/kostecki-wins-his-way-into-adelaide-triple-eight-sinks/"], ["Speedcafe: Sunday qualifying", "https://speedcafe.com/supercars-news-2026-sandown-500-sunday-qualifying-results-payne-fastest-brown-waters-comments-reaction/"], ["Speedcafe: Sunday Shootout", "https://speedcafe.com/supercars-news-2026-sandown-500-sunday-top-10-shootout-results-payne-fastest-reaction-comments/"], ["Supercars.com: Race 34 report", "https://www.supercars.com/news/supercars-news-2026-sandown-500-sunday-race-report-matt-payne-wins-tense-finish-thriller-finals-top-four-set"], ["Speedcafe: Race 34 report", "https://speedcafe.com/supercars-news-2026-sandown-500-race-2-results-matt-payne-wins-anton-de-pasquale-second-comments-reaction-video-highlights/"], ["V8 Sleuth: Race 34 results", "https://www.v8sleuth.com.au/payne-supreme-at-sandown-as-feeney-mostert-advance/"], ["Supercars.com: Grand Final field set", "https://www.supercars.com/news/supercars-news-2026-finals-sandown-500-points-standings-drivers-adelaide-grand-final"], ["Supercars.com: teams standings", "https://www.supercars.com/standings/2026/supercars/teams"], ["Sandown Further Supplementary Regulations (D14.1.5.1)", ""]], "14": [["Supercars.com: 2026 race formats", "https://www.supercars.com/news/supercars-news-2026-race-formats-announced-season-sprint-cup-enduro-finals"]]};
 // fill winners from classifications
 R.forEach(ev => ev.races.forEach(x => { const o = x.full || x.top || x.pod; if (o && !x.w) x.w = o[0]; }));
 
@@ -1008,8 +1027,8 @@ const ORDER = {
 const PTS10 = {Payne:2275,Feeney:2155,Allen:2069,Kostecki:1971,Waters:1962,DePasquale:1879,Brown:1870,Mostert:1713,Wood:1594,LeBrocq:1313,Heimgartner:1251,Randle:1250,Ojeda:1243,Golding:1226,Reynolds:1035,Hill:944,Gray:941,Bates:815,Cameron:807,Murray:774,Fraser:715,Jones:710,Walls:663,Stewart:639};
 const PTS11 = {Payne:2490,Feeney:2285,Kostecki:2271,Brown:2146,Allen:2131,Waters:2055,DePasquale:1879,Mostert:1713,Wood:1638,LeBrocq:1547,Heimgartner:1423,Randle:1404,Golding:1393,Ojeda:1363,Reynolds:1114,Bates:1069,Hill:1045,Gray:993,Murray:972,Cameron:917,Fraser:788,Jones:767,Stewart:725,Walls:711};
 // Race 30 points from the official classification (supercars.com).
-// Teams' championship: official table after Sandown (supercars.com), including the Gold Coast penalties (Walkinshaw TWG -50, Blanchard -30). Team points don't reset for the Finals (rule D14.5.1.1). Single-car entries score as their own team.
-const TEAMPTS = {"Grove Racing":5214,"Triple Eight":5066,"Tickford Racing":4056,"Walkinshaw TWG Racing":4023,"Dick Johnson Racing":3890,"Team 18":3653,"Brad Jones Racing":3034,"Matt Stone Racing":2915,"Blanchard Racing Team":2611,"PremiAir Racing":2680,"Erebus Motorsport":1939,"Brad Jones Racing (96)":962,"SCT Motorsport":835};
+// Teams' championship: official final table after the Grand Final (supercars.com), including the Gold Coast penalties (Walkinshaw TWG -50, Blanchard -30). Team points don't reset for the Finals (rule D14.5.1.1). Single-car entries score as their own team.
+const TEAMPTS = {"Grove Racing":5473,"Triple Eight":5255,"Tickford Racing":4223,"Walkinshaw TWG Racing":4151,"Dick Johnson Racing":4097,"Team 18":3818,"Brad Jones Racing":3141,"Matt Stone Racing":3025,"PremiAir Racing":2830,"Blanchard Racing Team":2627,"Erebus Motorsport":2079,"Brad Jones Racing (96)":1021,"SCT Motorsport":877};
 const PTS9 = {Feeney:2107,Payne:2077,Kostecki:1878,Waters:1852,Allen:1793,DePasquale:1697,Brown:1636,Mostert:1413,Wood:1340,Golding:1226,LeBrocq:1171,Randle:1120,Heimgartner:1084,Ojeda:1028,Reynolds:983,Hill:865,Cameron:763,Gray:762,Bates:729,Fraser:715,Murray:701,Jones:648,Walls:596,Stewart:538};
 // Finals points after the Gold Coast (supercars.com shows these on top of the 3,000 every finalist started on, rule D14.4.1.2).
 const FIN12 = {Payne:376,Feeney:372,Kostecki:325,Mostert:316,Brown:267,Waters:232,DePasquale:216,Wood:198,Allen:143,LeBrocq:75};
@@ -1025,11 +1044,19 @@ const OUT12 = {Wood:3281,Allen:3205,LeBrocq:3183};
 // The rest: previous total plus Races 33 and 34 (Schedule D1). Cameron didn't finish Race 33 and scored nothing.
 const PTS13 = {Heimgartner:1805,Golding:1679,Randle:1631,Ojeda:1599,Reynolds:1369,Bates:1296,Murray:1295,Hill:1219,Gray:1151,Cameron:1036,Jones:962,Walls:835,Stewart:830,Fraser:788,Hughes:167};
 ORDER[13] = FINALS13.concat(Object.keys(OUT12), Object.keys(PTS13));
+// Final points after the Grand Final (supercars.com): the four restarted on 5,000 plus their Sandown bonus (rule D14.4.3). Feeney champion.
+const FIN14 = {Feeney:5388,Payne:5345,Kostecki:5285,Mostert:5128};
+const FINALS14 = Object.keys(FIN14);
+// Eliminated at Sandown and the Gold Coast: their previous total plus Races 35 to 37 (Schedule D1, official classifications), my sums.
+const OUT13 = {Waters:4451,DePasquale:4373,Brown:4210};
+const OUT12F = {Wood:3479,Allen:3443,LeBrocq:3243};
+const PTS14 = {Heimgartner:1954,Ojeda:1759,Randle:1751,Golding:1679,Murray:1455,Reynolds:1446,Bates:1400,Hill:1349,Gray:1193,Cameron:1052,Jones:1021,Stewart:904,Walls:877,Fraser:788,Hughes:279};
+ORDER[14] = FINALS14.concat(Object.keys(OUT13), Object.keys(OUT12F), Object.keys(PTS14));
 // Fastest lap in each race, from the official classifications on supercars.com (driver with the lowest best lap)
 const FASTEST = {1:"Ojeda",2:"Golding",3:"Murray",4:"Kostecki",5:"Allen",6:"Allen",7:"Payne",8:"Wood",9:"Feeney",10:"Wood",11:"Payne",12:"Payne",13:"Payne",14:"Feeney",15:"Ojeda",16:"Feeney",17:"Golding",18:"Mostert",19:"DePasquale",20:"Kostecki",21:"LeBrocq",22:"Murray",23:"Feeney",24:"Feeney",25:"Allen",26:"Feeney",27:"Brown",28:"Kostecki",29:"Brown",30:"Kostecki",31:"Heimgartner",32:"Mostert"};
 const FL = {};
 Object.values(FASTEST).forEach(k => FL[k] = (FL[k] || 0) + 1);
-const POLES = {Payne:10,Kostecki:6,Feeney:6,Waters:3,Brown:2,Wood:2,DePasquale:1,Mostert:1,Heimgartner:1,Golding:1,Bates:1};
+const POLES = {Payne:10,Feeney:8,Kostecki:6,Waters:3,Wood:3,Brown:2,DePasquale:1,Mostert:1,Heimgartner:1,Golding:1,Bates:1};
 
 const $ = s => document.querySelector(s);
 const el = (t, a = {}, h = "") => { const e = document.createElement(t); for (const k in a) e.setAttribute(k, a[k]); e.innerHTML = h; return e; };
@@ -1040,20 +1067,12 @@ R.forEach(ev => ev.races.forEach(x => { if (x.w && ev.done) WINS[x.w] = (WINS[x.
 
 // Hero leaderboard
 const lb = $("#leaderboard");
-FINALS13.slice(0, 4).forEach((k, i) => {
-  const gap = i ? `−${FIN13[FINALS13[0]] - FIN13[k]}` : "Leader";
-  lb.append(el("div", {}, `<span class="p">P${i + 1} · #${D[k].no}</span><span class="n">${D[k].n}</span><span class="pts">${FIN13[k].toLocaleString()} pts after Sandown · ${gap}</span>`));
+ORDER[14].slice(0, 5).forEach((k, i) => {
+  const pts = FIN14[k] || OUT13[k], gap = i === 0 ? "Champion" : i < 4 ? `−${FIN14.Feeney - pts}` : "Out at Sandown";
+  lb.append(el("div", {}, `<span class="p">P${i + 1} · #${D[k].no}</span><span class="n">${D[k].n}</span><span class="pts">${pts.toLocaleString()} pts, final · ${gap}</span>`));
 });
 
-// Countdown to Race 35 at Adelaide: Fri 27 Nov 2026, 4:20pm ACDT = 05:50 UTC (5:50am GMT).
-const start = Date.UTC(2026, 10, 27, 5, 50, 0);
-function tick() {
-  const ms = start - Date.now(), cd = $("#countdown");
-  if (ms <= 0) { cd.innerHTML = `<div><b>Race weekend</b><span>Check results below</span></div>`; return; }
-  const d = Math.floor(ms / 864e5), h = Math.floor(ms / 36e5) % 24, m = Math.floor(ms / 6e4) % 60;
-  cd.innerHTML = [[d, "days"], [h, "hrs"], [m, "min"]].map(([v, l]) => `<div><b>${String(v).padStart(2, "0")}</b><span>${l}</span></div>`).join("") + `<div><b style="font-size:14px;line-height:2.4">to race day</b><span>Race 35 · Fri 27 Nov · 5:50am GMT (4:20pm ACDT)</span></div>`;
-}
-tick(); setInterval(tick, 30000);
+// Countdown replaced by the 2026 champion banner after the Grand Final (29 Nov 2026).
 
 // Calendar
 const cal = $("#cal");
@@ -1150,6 +1169,24 @@ const PITBOARDS = {
     "<b>Form guide.</b> Mostert and Feeney won a race each at Sandown in 2025. <a href=\"/predictor/sandown/\">What each driver needs →</a>",
   ],
   src: 'Sources: Supercars 2026 Operations Manual, Division D (Sporting Rules) D14.4.2, D14.1.5.1 and Schedule D1 points. Gaps are my own sums.',
+ },
+ 14: {
+  id: "adelaide-2026-grand-final",
+  until: "2026-11-27T05:50:00Z", // Race 35 start: Fri 27 Nov, 5:50am GMT (4:20pm ACDT)
+  sign: [["Pit board", "sm"], ["Adelaide", "y"], ["4 in · 1 champ", ""]],
+  label: "Pit board · the Grand Final",
+  line: "Four drivers, three races, one champion. Matt Payne starts 30 points clear, and finishing second in every race would be enough.",
+  note: [
+    "<b>The reset.</b> Sandown points are wiped. All four restart on 5,000 plus a bonus for where they finished at Sandown (rules D14.4.3.1 and D14.4.3.2): Payne 5,150, Kostecki 5,120, Feeney 5,096 and Mostert 5,078. Whoever has the most after Race 37 is champion (rule D14.4.3.3).",
+    "<b>Three races, 300 points.</b> Friday's Race 35 is 100 km and pays 50 for a win, with 4 points between first and second. Saturday's Race 36 and Sunday's Race 37 are 250 km and pay 125 for a win, then 115, 106 and 97 (Schedule D1). The two long races decide most of it.",
+    "<b>Payne.</b> Second in all three races is enough to win the title, even if the same rival wins all three: that only closes the gap by 24. Finishing ahead of the other three in each race seals it.",
+    "<b>Kostecki, 30 behind.</b> He needs to finish about two places ahead of Payne in each race at the front. Win all three with Payne third and he's champion by 16. Beating Payne by one place every time leaves him 6 short.",
+    "<b>Feeney, 54 behind.</b> He needs about three places a race on Payne, and to stay ahead of Kostecki. If Friday's race is a draw between them, winning both long races with Payne fourth puts him 2 ahead; with Payne third, he's 16 short.",
+    "<b>Mostert, 72 behind.</b> The long shot. Even winning all three races isn't enough if Payne is fourth every time; with Payne fifth it is, by 12.",
+    "<b>If it's a tie.</b> The champion is the driver with the most race wins across the whole season, Adelaide included, then the most seconds, and so on (rule D14.4.3.4). Going in, Kostecki has 9 wins, Feeney 7, Payne 6 and Mostert 3, so a tie with Kostecki goes his way.",
+    "<b>Form guide.</b> Kostecki, Feeney and Payne won a race each in Adelaide in 2025. Mostert didn't. <a href=\"/predictor/\">The predictor's odds →</a>",
+  ],
+  src: 'Sources: Supercars 2026 Operations Manual, Division D (Sporting Rules) D14.4.3 and Schedule D1 points; 2026 Adelaide Supplementary Regulations (timetable). Win counts from this site\'s results. Gaps and scenarios are my own sums.',
  },
 };
 const PITBOARD = Object.values(PITBOARDS).find(pb => Date.now() < Date.parse(pb.until)) || null;
@@ -1287,7 +1324,7 @@ addEventListener("hashchange", openPostFromHash);
 // Each round has its own link, e.g. monaro.co.uk/#bathurst
 const slug = ev => ev.short.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/^the /, "").replace(/\s+/g, "-");
 const fromHash = () => R.find(ev => "#" + slug(ev) === location.hash.toLowerCase());
-let initial = 13;
+let initial = 14;
 const linked = fromHash();
 if (linked) initial = linked.r;
 showRound(initial);
@@ -1300,12 +1337,12 @@ const winners = Object.keys(WINS).length;
 $("#tiles").innerHTML = [
   [`${races.length}/37`, "races completed"],
   [winners, "different race winners"],
-  ["30", "points between Payne and Kostecki at the start of the Grand Final"],
+  ["43", "points between champion Feeney and Payne at the end"],
   [`${WINS.Kostecki}`, "wins for Kostecki, the most of anyone"],
 ].map(([b, s]) => `<div class="tile"><b class="mono" style="font-family:var(--font-display)">${b}</b><span>${s}</span></div>`).join("");
 
 // Bump chart
-const ROUNDS = [2,3,4,5,6,7,8,9,10,11,12,13];
+const ROUNDS = [2,3,4,5,6,7,8,9,10,11,12,13,14];
 const ALL = ORDER[9];
 let sel = ["Payne","Feeney","Kostecki","Allen"];
 const SLOTS = ["--s1","--s2","--s3","--s4"];
@@ -1324,9 +1361,9 @@ function drawChips() {
 }
 function drawBump() {
   const W = 900, H = 520, L = 40, Rt = 130, T = 26, B = 30;
-  const x = r => L + (r - 2) * (W - L - Rt) / 11;
+  const x = r => L + (r - 2) * (W - L - Rt) / 12;
   const y = p => T + (p - 1) * (H - T - B) / 23;
-  let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Championship position after each round from round 2 to round 13">`;
+  let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Championship position after each round from round 2 to round 14">`;
   [1,5,10,15,20,24].forEach(p => s += `<line x1="${L}" x2="${W - Rt}" y1="${y(p)}" y2="${y(p)}" stroke="var(--line)" stroke-width="1"/><text x="${L - 10}" y="${y(p) + 4}" text-anchor="end">P${p}</text>`);
   // Cut lines: top 10 make the Finals, top 7 survive the Gold Coast, top 4 survive Sandown.
   [[10, "Finals cut"], [7, "Gold Coast cut"], [4, "Sandown cut"]].forEach(([n, label]) => { const cy = (y(n) + y(n + 1)) / 2;
@@ -1362,10 +1399,10 @@ drawChips(); drawBump();
 $("#bump-table").innerHTML = `<table><thead><tr><th>Driver</th>${ROUNDS.map(r => `<th class="num">R${r}</th>`).join("")}</tr></thead><tbody>${ALL.map(k => `<tr><td>${D[k].n}</td>${ROUNDS.map(r => { const p = ORDER[r].indexOf(k); return `<td class="num">${p >= 0 ? p + 1 : "—"}</td>`; }).join("")}</tr>`).join("")}</tbody></table>`;
 
 // Points bars
-// Bars show points scored above the 4,000 restart, so the gaps are visible.
-const max = FIN13[FINALS13[0]] - 4000;
-$("#points-bars").innerHTML = FINALS13.map((k, i) => (i === 4 ? `<div class="cutline">Eliminated at Sandown</div>` : "") +
-  `<div class="bar-row${i >= 4 ? " cut" : ""}"><span class="lab">${i + 1}. ${ln(k)}</span><span class="track"><span class="fill" style="width:${(FIN13[k] - 4000) / max * 100}%"></span></span><span class="val">${FIN13[k].toLocaleString()}</span></div>`).join("");
+// Bars show points scored above the 5,000 restart, so the gaps are visible.
+const max = FIN14[FINALS14[0]] - 5000;
+$("#points-bars").innerHTML = FINALS14.map((k, i) =>
+  `<div class="bar-row"><span class="lab">${i + 1}. ${ln(k)}${i === 0 ? " · champion" : ""}</span><span class="track"><span class="fill" style="width:${(FIN14[k] - 5000) / max * 100}%"></span></span><span class="val">${FIN14[k].toLocaleString()}</span></div>`).join("");
 
 // Wins & poles
 const wp = Object.keys(D).filter(k => WINS[k] || POLES[k] || FL[k]).sort((a, b) => (WINS[b] || 0) - (WINS[a] || 0) || (POLES[b] || 0) - (POLES[a] || 0) || (FL[b] || 0) - (FL[a] || 0));
@@ -1386,9 +1423,9 @@ $("#makes").innerHTML = Object.entries(M).map(([m, w]) => `<details><summary cla
   `<p class="small muted">Ford Mustang, Toyota GR Supra and Chevrolet Camaro. ${M.Ford} of ${races.length} wins have gone to a Mustang.</p>`;
 
 // Standings
-const st = ORDER[13];
-$("#standings").innerHTML = `<table><thead><tr><th class="num">Pos</th><th>Car</th><th>Driver</th><th>Team</th><th class="num">Points</th><th class="num">Wins</th><th class="num">Poles</th><th class="num">Move R12→R13</th></tr></thead><tbody>${st.map((k, i) => {
-  const p10 = FIN13[k] || OUT12[k] || PTS13[k], p9 = ORDER[12].indexOf(k) + 1;
+const st = ORDER[14];
+$("#standings").innerHTML = `<table><thead><tr><th class="num">Pos</th><th>Car</th><th>Driver</th><th>Team</th><th class="num">Points</th><th class="num">Wins</th><th class="num">Poles</th><th class="num">Move R13→R14</th></tr></thead><tbody>${st.map((k, i) => {
+  const p10 = FIN14[k] || OUT13[k] || OUT12F[k] || PTS14[k], p9 = ORDER[13].indexOf(k) + 1;
   const mv = p9 ? p9 - (i + 1) : null;
   const mvTxt = mv == null ? "—" : mv === 0 ? "–" : mv > 0 ? `<span style="color:var(--good)">▲ ${mv}</span>` : `<span style="color:var(--accent)">▼ ${-mv}</span>`;
   return `<tr${i === 3 || i === 6 || i === 9 ? ' style="border-bottom:2px dashed var(--accent)"' : ""}><td class="num">${i + 1}</td><td>#${D[k].no}</td><td><span class="make ${D[k].make}"></span>${D[k].n}</td><td>${teamNow(k)}</td><td class="num">${p10.toLocaleString()}</td><td class="num">${WINS[k] || 0}</td><td class="num">${POLES[k] || 0}</td><td class="num">${mvTxt}</td></tr>`;
@@ -1397,28 +1434,7 @@ $("#standings").innerHTML = `<table><thead><tr><th class="num">Pos</th><th>Car</
 
 // Race weekend box: Supercars sessions only, latest first. Updated after each session; set WKND = null between events.
 // Times: UK first, local in brackets. Gold Coast is AEST (no daylight saving): Fri/Sat BST = AEST - 9h; Sun 25 Oct (UK clocks back) GMT = AEST - 10h.
-const WKND = {
-  event: "Adelaide Grand Final",
-  tz: "ACDT", // South Australia: daylight saving, GMT = ACDT - 10.5h
-  updated: "Sun 29 Nov, 07:50 GMT (18:20 ACDT)",
-  upnext: [
-    ["Full report and final standings", "later today"],
-  ],
-  sessions: [
-    { name: "Race 37", day: "Sun", lead: "Broc Feeney is the 2026 Supercars champion. He won the decider from pole by 3.42s over Kai Allen, finishing on 5388 points, 43 clear of Matt Payne (5345), with Brodie Kostecki 3rd (5285) and Chaz Mostert 4th (5128). Payne broke a front damper on lap 1, lost a lap in the pits and recovered to 10th. Kostecki took a 15s penalty for contact with Jobe Stewart and later retired after a clutch failure and crash at Turn 11. Three safety cars, a lap 1 pile-up and nine retirements made it a race of attrition.",
-      top: [["Broc Feeney","Triple Eight","Winner"],["Kai Allen","Grove Racing","+3.4245"],["Cooper Murray","PremiAir Racing","+8.8391"],["Cam Waters","Tickford Racing","+13.5687"],["Andre Heimgartner","Brad Jones Racing","+13.9304"],["Cameron Hill","Brad Jones Racing","+14.8210"],["Thomas Randle","Tickford Racing","+16.2724"],["Ryan Wood","Walkinshaw TWG Racing","+17.6099"],["Jayden Ojeda","PremiAir Racing","+17.9409"],["Matt Payne","Grove Racing","+22.4978"]],
-      src: [["Supercars", "https://www.supercars.com/news/supercars-news-2026-adelaide-grand-final-sunday-race-report-broc-feeney-win-champion-crash-video"], ["Supercars standings", "https://www.supercars.com/news/supercars-news-2026-final-championship-standings-broc-feeney-crowned-champion-points-gaps-adelaide-grand-final"], ["V8 Sleuth", "https://www.v8sleuth.com.au/feeney-wins-adelaide-crash-fest-to-snatch-championship/"], ["Speedcafe", "https://speedcafe.com/supercars-news-2026-adelaide-grand-final-sunday-race-result-broc-feeney-wins-championship-comments-reaction/"]] },
-    { name: "Top 10 Shootout, Race 37", day: "Sun", short: "Broc Feeney pole, 1:18.6636, from Allen and Le Brocq; Payne 8th, Kostecki 13th" },
-    { name: "Qualifying, Race 37", day: "Sun", short: "Kai Allen fastest, 1:18.2116 (lap record per V8 Sleuth), from Feeney and Payne; Kostecki 13th, Mostert 14th" },
-    { name: "Race 36", day: "Sat", short: "Broc Feeney won from Kostecki and Waters; Payne 4th, Mostert out on lap 1. Payne leads Kostecki by 1, Feeney 23 back" },
-    { name: "Top 10 Shootout, Race 36", day: "Sat", short: "Broc Feeney pole, 1:19.0233, from Payne and Kostecki; Waters no time; Mostert 13th" },
-    { name: "Qualifying, Race 36", day: "Sat", short: "Matt Payne fastest, 1:18.8536, from Feeney and Kostecki; Mostert 13th; Golding crashed at Turn 8" },
-    { name: "Race 35", day: "Fri", short: "Brodie Kostecki won from Wood and Feeney; Payne 4th, Mostert out on lap 10. Payne leads Kostecki by 19 points" },
-    { name: "Qualifying, Race 35", day: "Fri", short: "Ryan Wood pole, 1:18.8928, from Allen; Mostert 3rd, Payne 4th, Kostecki 5th, Feeney 8th" },
-    { name: "Practice 2", day: "Fri", short: "Kai Allen fastest, 1:18.8397, from Payne and Kostecki; Mostert 7th, Feeney 13th" },
-    { name: "Practice 1", day: "Thu", short: "Brodie Kostecki fastest, 1:19.8877, from Waters and Mostert; Feeney 13th, Payne 16th; ended early after Walls crashed" },
-  ],
-};
+const WKND = null;
 function renderWknd() {
   const box = $("#wknd");
   if (!WKND) { box.hidden = true; return; }
