@@ -2,6 +2,164 @@
  "about": "Pit Lane: the day's top 10 Supercars stories. Headlines and summaries are written for Monaro.co.uk; links go to the original stories. Newest day first. A link with \"archived\" points to a saved copy; \"gone\": true means the source removed the story.",
  "days": [
   {
+   "date": "2026-11-29",
+   "updated": "2026-11-29T07:10:00Z",
+   "stories": [
+    {
+     "h": "Feeney is the 2026 Supercars champion",
+     "t": "Broc Feeney won the Adelaide finale from pole by 3.4s over Kai Allen to take his first title, while rivals Matt Payne finished tenth and Brodie Kostecki crashed out.",
+     "pub": "2026-11-29T06:45:00Z",
+     "move": "New",
+     "links": [
+      {
+       "src": "Supercars",
+       "url": "https://www.supercars.com/news/supercars-news-2026-adelaide-grand-final-sunday-race-report-broc-feeney-win-champion-crash-video"
+      },
+      {
+       "src": "Speedcafe",
+       "url": "https://speedcafe.com/supercars-news-2026-adelaide-grand-final-sunday-race-result-broc-feeney-wins-championship-comments-reaction/"
+      }
+     ]
+    },
+    {
+     "h": "Broken damper wrecks Payne's title bid",
+     "t": "The points leader pitted on lap one with a broken left-front shock absorber and went a lap down. A later five-second penalty for hitting Will Brown left him tenth.",
+     "pub": "2026-11-29T05:00:00Z",
+     "move": "New",
+     "links": [
+      {
+       "src": "Speedcafe",
+       "url": "https://speedcafe.com/supercars-news-2026-adelaide-grand-final-matt-payne-mechanical-damper-issue-comments-reaction-details/"
+      },
+      {
+       "src": "Supercars",
+       "url": "https://www.supercars.com/news/supercars-news-2026-matt-payne-suffers-early-hit-adelaide-grand-final-mechanical-issue-explained"
+      }
+     ]
+    },
+    {
+     "h": "Penalty, clutch failure and crash end Kostecki's hopes",
+     "t": "Kostecki got 15 seconds for pitching Jobe Stewart into the barrier, then crashed at Turn 11 on lap 27 with a failing clutch, collecting both Erebus cars.",
+     "pub": "2026-11-29T05:30:00Z",
+     "move": "New",
+     "links": [
+      {
+       "src": "Supercars",
+       "url": "https://www.supercars.com/news/supercars-news-2026-brodie-kostecki-crash-championship-incident-video-djr-crash-penalty-clutch-issues"
+      },
+      {
+       "src": "Speedcafe",
+       "url": "https://speedcafe.com/supercars-news-2026-adelaide-grand-final-sunday-race-brodie-kostecki-crash-dnf-video-reaction-comments/"
+      }
+     ]
+    },
+    {
+     "h": "Feeney on Sunday pole as Kostecki misses Shootout",
+     "t": "Kostecki qualified only 13th, 0.02s off the Shootout, before Feeney took pole for the decider. Payne started eighth, one point ahead of Kostecki.",
+     "pub": "2026-11-29T02:51:00Z",
+     "move": "New",
+     "links": [
+      {
+       "src": "Speedcafe",
+       "url": "https://speedcafe.com/supercars-news-2026-adelaide-grand-final-sunday-top-10-shootout-results-broc-feeney-pole-position-comments-reaction/"
+      },
+      {
+       "src": "Supercars",
+       "url": "https://www.supercars.com/news/supercars-news-2026-brodie-kostecki-elimination-adelaide-grand-final-championship-fight-qualifying-result",
+       "label": "Kostecki out"
+      },
+      {
+       "src": "Supercars",
+       "url": "https://www.supercars.com/news/supercars-news-2026-adelaide-sunday-qualifying-report-broc-feeney-pole-championship-advantage-grand-final",
+       "label": "Qualifying"
+      }
+     ]
+    },
+    {
+     "h": "Feeney's Saturday win set up three-way decider",
+     "t": "Feeney won Race 36 ahead of Kostecki and Cam Waters, cutting his deficit from 51 to 23 points. Payne's fourth left him one point clear of Kostecki.",
+     "pub": "2026-11-28T07:05:00Z",
+     "move": "New",
+     "links": [
+      {
+       "src": "Supercars",
+       "url": "https://www.supercars.com/news/supercars-news-2026-finals-points-standings-saturday-chaz-mostert-crash-broc-feeney-win-incident"
+      },
+      {
+       "src": "Autosport",
+       "url": "https://www.autosport.com/supercars/news/supercars-adelaide-title-fight-goes-down-to-sunday-after-broc-feeney-win-in-race-2/10878579/"
+      }
+     ]
+    },
+    {
+     "h": "Penrite Racing docked 15 teams' points",
+     "t": "Stewards penalised Penrite Racing 15 points and fined it $1000 after two pit crew worked with visors not fully closed during Saturday's race, keeping the teams' title alive.",
+     "pub": "2026-11-28T12:45:00Z",
+     "move": "New",
+     "links": [
+      {
+       "src": "Supercars",
+       "url": "https://www.supercars.com/news/supercars-news-2026-penrite-racing-docked-points-teams-championship-penalty-triple-eight-adelaide"
+      }
+     ]
+    },
+    {
+     "h": "Cameron cleared after 32g Saturday crash",
+     "t": "Aaron Cameron was cleared after hospital checks, and extra fencing went up at Turn 3 after footage showed photographers standing behind the wall he hit.",
+     "pub": "2026-11-28T23:50:00Z",
+     "move": "Down 6",
+     "links": [
+      {
+       "src": "Supercars",
+       "url": "https://www.supercars.com/news/supercars-news-2026-aaron-cameron-cleared-update-hospital-crash-video-blanchard-racing-team-adelaide"
+      },
+      {
+       "src": "Speedcafe",
+       "url": "https://speedcafe.com/supercars-news-2026-adelaide-grand-final-aaron-cameron-chaz-mostert-crash-photographer-update-amatuer-footage/",
+       "label": "Extra barrier"
+      },
+      {
+       "src": "Speedcafe",
+       "url": "https://speedcafe.com/supercars-news-2026-adelaide-grand-final-aaron-cameron-health-update-crash-injury-hospital-comment/",
+       "label": "Cameron speaks"
+      }
+     ]
+    },
+    {
+     "h": "Morris snatches Super2 title from fourth",
+     "t": "Tickford's Nash Morris arrived 15 points behind but won the final race from lights to flag, beating Brad Vaughan to the crown.",
+     "pub": "2026-11-29T04:13:00Z",
+     "move": "New",
+     "links": [
+      {
+       "src": "Speedcafe",
+       "url": "https://speedcafe.com/supercars-news-2026-adelaide-grand-final-super2-series-sunday-race-results-nash-morris-win/"
+      },
+      {
+       "src": "Supercars",
+       "url": "https://www.supercars.com/news/supercars-news-2026-super2-adelaide-race-2-report-nash-morris-lochie-dalton-crash-incident-video"
+      }
+     ]
+    },
+    {
+     "h": "Farewell livery for Reynolds' last full-time start",
+     "t": "Team 18 worked overnight to wrap David Reynolds' Camaro in matte black, celebrating his career highlights for his final full-time race.",
+     "pub": "2026-11-28T23:15:00Z",
+     "move": "New",
+     "links": [
+      {
+       "src": "Supercars",
+       "url": "https://www.supercars.com/news/supercars-news-2026-team-18-surprises-davidreynolds-adelaide-final-race-farewell-livery-images"
+      },
+      {
+       "src": "Speedcafe",
+       "url": "https://speedcafe.com/supercars-news-2026-adelaide-grand-final-david-reynolds-new-livery-final-start-photos-images-snowy-river/"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-11-28",
    "updated": "2026-11-28T07:05:00Z",
    "stories": [
