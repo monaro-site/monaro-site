@@ -2,6 +2,157 @@
  "about": "Pit Lane: the day's top 10 Supercars stories. Headlines and summaries are written for Monaro.co.uk; links go to the original stories. Newest day first. A link with \"archived\" points to a saved copy; \"gone\": true means the source removed the story.",
  "days": [
   {
+   "date": "2026-11-30",
+   "updated": "2026-11-30T07:10:00Z",
+   "stories": [
+    {
+     "h": "Feeney's title margin settles at 43 points",
+     "t": "Final standings put Broc Feeney 43 points clear of Matt Payne, with Brodie Kostecki third, 103 back, after a finale with only 13 classified finishers.",
+     "pub": "2026-11-29T07:10:00Z",
+     "move": "Same",
+     "links": [
+      {
+       "src": "Supercars",
+       "url": "https://www.supercars.com/news/supercars-news-2026-final-championship-standings-broc-feeney-crowned-champion-points-gaps-adelaide-grand-final"
+      },
+      {
+       "src": "Autosport",
+       "url": "https://www.autosport.com/supercars/news/supercars-adelaide-broc-feeney-seals-title-with-victory-in-finale/10878898/"
+      }
+     ]
+    },
+    {
+     "h": "Erebus drops Stewart, promotes Dalton",
+     "t": "Erebus and Jobe Stewart have split after one season despite a multi-year deal. Super2 front-runner Lochie Dalton takes the #9 Camaro, giving Erebus two rookies in 2027.",
+     "pub": "2026-11-30T00:18:00Z",
+     "move": "New",
+     "links": [
+      {
+       "src": "V8 Sleuth",
+       "url": "https://www.v8sleuth.com.au/erebus-promotes-dalton-to-full-time-2027-supercars-seat/"
+      },
+      {
+       "src": "Speedcafe",
+       "url": "https://speedcafe.com/supercars-news-2026-adelaide-grand-final-erebus-motorsport-splits-with-jobe-stewart-announcement-exit/"
+      },
+      {
+       "src": "Supercars",
+       "url": "https://www.supercars.com/news/supercars-news-2026-lochie-dalton-erebus-motorsport-2027-contract-announcement-driver-market-super2"
+      },
+      {
+       "src": "V8 Sleuth",
+       "url": "https://www.v8sleuth.com.au/how-the-2027-supercars-grid-now-looks/",
+       "label": "2027 grid"
+      }
+     ]
+    },
+    {
+     "h": "DJR chief executive Megan Foster resigns",
+     "t": "Foster, the first female CEO of a Supercars team, is leaving Dick Johnson Racing less than a year after joining from sponsor Viva Energy.",
+     "pub": "2026-11-30T00:05:00Z",
+     "move": "New",
+     "links": [
+      {
+       "src": "Speedcafe",
+       "url": "https://speedcafe.com/supercars-news-2026-dick-johnson-racing-ceo-megan-foster-ceo-brodie-kostecki-adelaide-grand-final/"
+      },
+      {
+       "src": "V8 Sleuth",
+       "url": "https://www.v8sleuth.com.au/dick-johnson-racing-chief-executive-resigns/"
+      }
+     ]
+    },
+    {
+     "h": "Grove says Payne penalty didn't cost the title",
+     "t": "Stewards ruled Payne gained an unfair pass by nudging Will Brown. Brenton Grove said the five seconds hurt, but the damaged car lacked the pace for the third place Payne needed.",
+     "pub": "2026-11-30T05:44:00Z",
+     "move": "Same",
+     "links": [
+      {
+       "src": "V8 Sleuth",
+       "url": "https://www.v8sleuth.com.au/grove-payne-penalty-didnt-decide-championship/"
+      },
+      {
+       "src": "Supercars",
+       "url": "https://www.supercars.com/news/supercars-news-2026-stewards-matt-payne-will-brown-incident-penalised-penalty-adelaide-grand-final",
+       "label": "Stewards"
+      },
+      {
+       "src": "Supercars",
+       "url": "https://www.supercars.com/news/supercars-news-2026-matt-payne-reaction-adelaide-grand-final-damper-failure-points-penrite-racing",
+       "label": "Payne reacts"
+      }
+     ]
+    },
+    {
+     "h": "Small clutch part ended Kostecki's campaign",
+     "t": "Dick Johnson Racing traced Kostecki's crash to a small broken clutch part, an issue that worsened after his clash with Jobe Stewart.",
+     "pub": "2026-11-29T07:45:00Z",
+     "move": "Down 2",
+     "links": [
+      {
+       "src": "Supercars",
+       "url": "https://www.supercars.com/news/supercars-news-2026-brodie-kostecki-clutch-part-broken-crash-video-djr-reaction-season-over"
+      }
+     ]
+    },
+    {
+     "h": "Dane slams Mostert after two more penalties",
+     "t": "Mostert was penalised for two separate incidents in Sunday's race, and PremiAir boss Roland Dane said the outgoing champion behaved like a teenager.",
+     "pub": "2026-11-30T06:00:00Z",
+     "move": "New",
+     "links": [
+      {
+       "src": "Supercars",
+       "url": "https://www.supercars.com/news/supercars-news-roland-dane-critical-chaz-mostert-stewards-explain-penalty-adelaide-incidents-crash"
+      }
+     ]
+    },
+    {
+     "h": "Feeney takes #1 as Triple Eight retires title car",
+     "t": "Feeney will run #1 in 2027, and Triple Eight plans to park his title-winning Mustang in a new display space at Banyo and build a fresh chassis.",
+     "pub": "2026-11-29T19:17:00Z",
+     "move": "New",
+     "links": [
+      {
+       "src": "V8 Sleuth",
+       "url": "https://www.v8sleuth.com.au/triple-eight-to-park-championship-winning-mustang/"
+      },
+      {
+       "src": "V8 Sleuth",
+       "url": "https://www.v8sleuth.com.au/feeney-to-run-1-for-supercars-title-defence/",
+       "label": "Running #1"
+      },
+      {
+       "src": "Supercars",
+       "url": "https://www.supercars.com/news/supercars-news-2026-broc-feeney-makes-decision-number-championship-win-triple-eight-revealed"
+      }
+     ]
+    },
+    {
+     "h": "Adelaide crowd dips as Powderfinger booked for 2027",
+     "t": "The Grand Final drew 262,200 over four days, down from 285,700 in its AC/DC year. Powderfinger will headline next year's Sunday night concert.",
+     "pub": "2026-11-30T03:20:00Z",
+     "move": "New",
+     "links": [
+      {
+       "src": "Speedcafe",
+       "url": "https://speedcafe.com/supercars-news-2026-adelaide-grand-final-attendance-crowd-number-total-revealed-records/"
+      },
+      {
+       "src": "Speedcafe",
+       "url": "https://speedcafe.com/supercars-news-2027-adelaide-grand-final-powderfinger-concert-details-how-to-get-tickets-reunion-tour/",
+       "label": "Powderfinger"
+      },
+      {
+       "src": "V8 Sleuth",
+       "url": "https://www.v8sleuth.com.au/headline-act-named-for-2027-adelaide-grand-final-concert/"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-11-29",
    "updated": "2026-11-29T07:10:00Z",
    "stories": [
