@@ -576,9 +576,13 @@ footer .wrap { display: grid; gap: 8px; }
         <p id="hero-lede">Broc Feeney won both 250 km races in Adelaide to take the 2026 title by 43 points from Matt Payne. He started Sunday 23 points behind, won from pole, and Payne could only fight back to 10th after breaking a damper on the opening lap. Brodie Kostecki, one point off the lead going in, retired with a clutch failure. Grove Racing won the teams' championship. <a href="#adelaide">Read the Grand Final report →</a></p>
       </div>
       <div class="next" aria-live="polite">
-        <div class="eyebrow">Next up · Off-season</div>
-        <div class="race">2027</div>
-        <div class="mono small" style="color:#c9cbc6">Round 1 · Sydney Motorsport Park · 26–28 February</div>
+        <div id="next-b12">
+          <div class="eyebrow">Next up · Bathurst 12 Hour</div>
+          <div class="race">Mount Panorama</div>
+          <div class="mono small" style="color:#c9cbc6">11–14 February · race starts Sat 13 Feb, 6:45pm GMT (Sun 14 Feb, 5:45am AEDT)</div>
+          <div class="countdown" id="countdown"></div>
+          <p class="small" style="color:#c9cbc6;margin:8px 0 0">Supercars drivers entered so far: Broc Feeney and Will Brown share a Triple Eight Mustang GT3, and Cam Waters, Chaz Mostert and Thomas Randle drive for Scott Taylor Motorsport.</p>
+        </div>
         <div class="champ-banner" id="champ-banner"><span class="k">2026 champion</span><b>Broc Feeney</b><span>#88 · Triple Eight · 5,388 pts · 9 wins</span></div>
         <a class="predict-link" href="/predictor/">How the predictor called it →</a>
       </div>
@@ -1073,6 +1077,23 @@ ORDER[14].slice(0, 5).forEach((k, i) => {
 });
 
 // Countdown replaced by the 2026 champion banner after the Grand Final (29 Nov 2026).
+
+// Next up: Bathurst 12 Hour countdown, then Round 1 once the 12 Hour is over.
+// Start assumed at the usual 5:45am AEDT until the 2027 timetable is out.
+(() => {
+  const b12 = Date.parse("2027-02-13T18:45:00Z"), end = b12 + 12.5 * 36e5, box = $("#next-b12");
+  const tick = () => {
+    const ms = b12 - Date.now(), cd = $("#countdown");
+    if (Date.now() > end) {
+      box.innerHTML = `<div class="eyebrow">Next up · Round 1</div><div class="race">Sydney</div><div class="mono small" style="color:#c9cbc6">Sydney Motorsport Park · 26–28 February</div>`;
+      return clearInterval(iv);
+    }
+    if (ms <= 0) { cd.innerHTML = `<div><b>Racing now</b><span>12 hours at Mount Panorama</span></div>`; return; }
+    const d = Math.floor(ms / 864e5), h = Math.floor(ms / 36e5) % 24, m = Math.floor(ms / 6e4) % 60;
+    cd.innerHTML = [[d, "days"], [h, "hrs"], [m, "min"]].map(([v, l]) => `<div><b>${String(v).padStart(2, "0")}</b><span>${l}</span></div>`).join("");
+  };
+  const iv = setInterval(tick, 30000); tick();
+})();
 
 // Calendar
 const cal = $("#cal");
