@@ -2,6 +2,114 @@
  "about": "Pit Lane: the day's top 10 Supercars stories. Headlines and summaries are written for Monaro.co.uk; links go to the original stories. Newest day first. A link with \"archived\" points to a saved copy; \"gone\": true means the source removed the story.",
  "days": [
   {
+   "date": "2026-12-01",
+   "updated": "2026-12-01T07:20:00Z",
+   "stories": [
+    {
+     "h": "Kostecki sweeps the Supercars Gala awards",
+     "t": "Kostecki won both the Jim Richards Award and the fan-voted Barry Sheene Medal, Feeney was formally crowned, and Grove Racing collected its first teams' championship.",
+     "pub": "2026-11-30T10:00:00Z",
+     "move": "New",
+     "links": [
+      {
+       "src": "Supercars",
+       "url": "https://www.supercars.com/news/supercars-news-2026-gala-awards-winners-brodie-kostecki-broc-feeney-barry-sheene-medal-jim-richards-award"
+      },
+      {
+       "src": "Speedcafe",
+       "url": "https://speedcafe.com/supecars-news-2026-gala-awards-brodie-kostecki-jim-richards-award-barry-sheene-medal-full-winners-list/"
+      },
+      {
+       "src": "V8 Sleuth",
+       "url": "https://www.v8sleuth.com.au/kostecki-sweeps-prestigious-awards-at-supercars-gala/"
+      },
+      {
+       "src": "Supercars",
+       "url": "https://www.supercars.com/news/supercars-news-2026-brodie-kostecki-speechless-gala-awards-jim-richards-award-win-reaction-djr",
+       "label": "Kostecki reacts"
+      }
+     ]
+    },
+    {
+     "h": "Adelaide carnage leaves teams with chassis decisions",
+     "t": "Sixteen of 24 cars crashed across the weekend, with only Penrite Racing avoiding repairs. Blanchard Racing Team's Cameron car may never race again.",
+     "pub": "2026-11-30T23:00:00Z",
+     "move": "New",
+     "links": [
+      {
+       "src": "Supercars",
+       "url": "https://www.supercars.com/news/supercars-news-2026-adelaide-crash-carnage-video-damage-chassis-incident-blanchard-walkinshaw-accident"
+      },
+      {
+       "src": "V8 Sleuth",
+       "url": "https://www.v8sleuth.com.au/blanchards-take-on-adelaide-horror-show/",
+       "label": "BRT's weekend"
+      }
+     ]
+    },
+    {
+     "h": "Mostert's rare double DNF weekend",
+     "t": "Mostert retired twice in one round for the first time since Adelaide 2014, only the third such weekend in his 181 rounds, ending his title defence.",
+     "pub": "2026-12-01T06:00:00Z",
+     "move": "Up 3",
+     "links": [
+      {
+       "src": "Supercars",
+       "url": "https://www.supercars.com/news/supercars-news-2026-chaz-mostert-adelaide-crash-video-double-dnf-nightmare-reaction-damage-walkinshaw"
+      }
+     ]
+    },
+    {
+     "h": "Penrite chose to race Feeney fairly",
+     "t": "Kai Allen pressured Feeney hard on the opening lap but Penrite Racing ruled out foul play to help Payne, avoiding a repeat of last year's finale.",
+     "pub": "2026-12-01T04:00:00Z",
+     "move": "New",
+     "links": [
+      {
+       "src": "Supercars",
+       "url": "https://www.supercars.com/news/supercars-news-2026-penrite-racing-championship-fight-tactics-fair-battle-kai-allen-cool-down-lap-adelaide"
+      }
+     ]
+    },
+    {
+     "h": "Le Brocq owns up to 'dumbest' crash",
+     "t": "Le Brocq clipped the inside wall at Turn 10 after losing sixth, firing his Camaro into the outer barrier hard enough to shift the concrete blocks.",
+     "pub": "2026-11-30T23:03:00Z",
+     "move": "New",
+     "links": [
+      {
+       "src": "Speedcafe",
+       "url": "https://speedcafe.com/supercars-news-2026-adelaide-grand-final-jack-le-brocq-crash-reaction-comments-video/"
+      }
+     ]
+    },
+    {
+     "h": "Nettlefold tells how he came to buy Supercars",
+     "t": "At the Gala, chairman and interim CEO Barclay Nettlefold said a Mark Skaife pitch five years ago started the journey to the RACE consortium's takeover.",
+     "pub": "2026-12-01T03:06:00Z",
+     "move": "New",
+     "links": [
+      {
+       "src": "V8 Sleuth",
+       "url": "https://www.v8sleuth.com.au/nettlefold-reveals-road-to-supercars-ownership/"
+      }
+     ]
+    },
+    {
+     "h": "Dalton and Vaughan on their Super2 title clash",
+     "t": "Lochie Dalton, who led most of the season, gave a diplomatic view of the lap-one collision with Brad Vaughan that ended his title hopes.",
+     "pub": "2026-12-01T00:00:00Z",
+     "move": "New",
+     "links": [
+      {
+       "src": "Supercars",
+       "url": "https://www.supercars.com/news/supercars-news-2026-lochie-dalton-brad-vaughan-react-super2-title-defining-clash-incident-adelaide"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-11-30",
    "updated": "2026-11-30T07:10:00Z",
    "stories": [
