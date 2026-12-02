@@ -2,6 +2,116 @@
  "about": "Pit Lane: the day's top 10 Supercars stories. Headlines and summaries are written for Monaro.co.uk; links go to the original stories. Newest day first. A link with \"archived\" points to a saved copy; \"gone\": true means the source removed the story.",
  "days": [
   {
+   "date": "2026-12-02",
+   "updated": "2026-12-02T07:10:00Z",
+   "stories": [
+    {
+     "h": "2026 was Supercars' most-watched season",
+     "t": "Foxtel reported more than two billion minutes viewed across Kayo, Fox Sports and Foxtel, with average streaming audiences up 10%. Bathurst, the Gold Coast and Adelaide streamed best.",
+     "pub": "2026-12-01T21:00:00Z",
+     "move": "New",
+     "links": [
+      {
+       "src": "Supercars",
+       "url": "https://www.supercars.com/news/supercars-news-2026-kayo-foxtel-record-season-streaming-minutes-numbers-audience-broadcast"
+      },
+      {
+       "src": "Speedcafe",
+       "url": "https://speedcafe.com/supercars-news-2026-tv-ratings-foxtel-fox-sports-kayo-streaming-viewer-numbers/"
+      }
+     ]
+    },
+    {
+     "h": "2027 tickets on sale this Friday",
+     "t": "Tickets for Sydney, Tasmania, Christchurch and Taupō go on general sale Friday 4 December at 00:30 UK (11:30 AEDT), with members getting early access the day before.",
+     "pub": "2026-12-01T19:00:00Z",
+     "move": "New",
+     "links": [
+      {
+       "src": "Supercars",
+       "url": "https://www.supercars.com/news/supercars-news-2027-tickets-go-on-sale-opening-four-events-nz-repco-supercars-championship-season"
+      },
+      {
+       "src": "Speedcafe",
+       "url": "https://speedcafe.com/supercars-news-2027-tickets-on-sale-date-confirmed-revealed-sydney-tasmania-christchurch-taupo/"
+      }
+     ]
+    },
+    {
+     "h": "Grove's teams' title tinged with regret",
+     "t": "Grove Racing beat Triple Eight to the teams' crown in its fifth season under Grove ownership, though it came on the weekend Matt Payne's drivers' title slipped away.",
+     "pub": "2026-12-02T01:03:00Z",
+     "move": "New",
+     "links": [
+      {
+       "src": "Speedcafe",
+       "url": "https://speedcafe.com/supercars-news-2026-adelaide-grand-final-grove-racing-teams-championship-gala-awards/"
+      }
+     ]
+    },
+    {
+     "h": "Vaughan's future unclear after Super2 near-miss",
+     "t": "Brad Vaughan fell six points short of Brad Jones Racing's first Super2 title since 2004 and admits his 2027 plans are now up in the air.",
+     "pub": "2026-12-02T02:00:00Z",
+     "move": "Up 3",
+     "links": [
+      {
+       "src": "Supercars",
+       "url": "https://www.supercars.com/news/supercars-news-2026-super2-brad-vaughan-title-defeat-bjr-future-uncertainty-racing-driver-market"
+      }
+     ]
+    },
+    {
+     "h": "Driver manager James Henderson dies at 63",
+     "t": "The athlete manager and former team co-owner looked after Garth Tander from the mid-2000s, and his DSEG Group also worked with Greg Murphy.",
+     "pub": "2026-12-02T06:14:00Z",
+     "move": "New",
+     "links": [
+      {
+       "src": "Speedcafe",
+       "url": "https://speedcafe.com/supercars-news-2026-james-henderson-dies-dseg-group-manager-garth-tander-greg-murphy-tasman-motorsport/"
+      }
+     ]
+    },
+    {
+     "h": "Heimgartner's comeback from the back to fifth",
+     "t": "Hit by Chaz Mostert on lap 18 and dropped to the rear, Andre Heimgartner fought back to fifth and even challenged for the podium in the finale.",
+     "pub": "2026-12-02T05:00:00Z",
+     "move": "New",
+     "links": [
+      {
+       "src": "Supercars",
+       "url": "https://www.supercars.com/news/supercars-news-2026-andre-heimgartner-adelaide-grand-final-crash-incident-comeback-drive"
+      }
+     ]
+    },
+    {
+     "h": "Van Gisbergen praises 'clinical' Feeney",
+     "t": "Watching from the US, Shane van Gisbergen hailed his former Triple Eight teammate for bouncing back from last year's heartbreak to win the title.",
+     "pub": "2026-12-01T23:00:00Z",
+     "move": "New",
+     "links": [
+      {
+       "src": "Supercars",
+       "url": "https://www.supercars.com/news/supercars-news-2026-shane-van-gisbergen-broc-feeney-championship-win-reaction-triple-eight"
+      }
+     ]
+    },
+    {
+     "h": "Bathurst 12 Hour adds 1000 campsites",
+     "t": "Demand has prompted the February event to open the Max Cameron Campground behind Hell Corner for the first time, taking capacity towards 4000 sites.",
+     "pub": "2026-12-02T03:30:00Z",
+     "move": "New",
+     "links": [
+      {
+       "src": "Supercars",
+       "url": "https://www.supercars.com/news/supercars-news-2027-meguiars-bathurst-12-hour-camping-expanded-announced-max-cameron-campground"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-01",
    "updated": "2026-12-01T07:20:00Z",
    "stories": [
