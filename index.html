@@ -1536,7 +1536,9 @@ async function renderPitLane() {
     const res = await fetch("/pit-lane/pit-lane.json", { cache: "no-cache" });
     day = (await res.json()).days[0];
   } catch (e) {}
-  const fresh = day && day.stories.length && Date.now() - Date.parse(day.updated) <= 48 * 3600e3;
+  // Off-season Pit Lane only posts on days with real news, so show the latest day for up to a week, labelled with its date once it is over a day old.
+  const age = day ? Date.now() - Date.parse(day.updated) : Infinity;
+  const fresh = day && day.stories.length && age <= 7 * 24 * 3600e3, today = age <= 36 * 3600e3;
   const st = fresh ? day.stories.slice(0, 10) : [];
   const news = fresh ? `
     <div class="pl-top${st.length < 3 ? " n" + st.length : ""}">${st.slice(0, 3).map(plStory).join("")}</div>
@@ -1544,7 +1546,7 @@ async function renderPitLane() {
     <div class="pl-foot">
       <div class="btns">${st.length > 3 ? `<button class="pl-more" type="button" aria-expanded="false" aria-controls="pl-rest">Show all ${st.length}</button>` : ""}<a class="arch" href="/pit-lane/">Pit Lane archive</a></div>
       <small>Summaries are written by Monaro.co.uk. Tap a headline to read the full story at its source.</small>
-    </div>` : `<div class="pl-foot"><small>Today's Pit Lane news isn't in yet. <a class="arch" href="/pit-lane/">Pit Lane archive</a></small></div>`;
+    </div>` : `<div class="pl-foot"><small>No big Supercars news this week. <a class="arch" href="/pit-lane/">Pit Lane archive</a></small></div>`;
   box.innerHTML = `
     <div class="pl-head">
       <div class="pl-title"><h2 id="pl-h">Pit <span>Lane</span></h2><span class="sub" id="pl-sub"></span></div>
@@ -1565,7 +1567,7 @@ async function renderPitLane() {
       panes[k].hidden = k !== which;
       box.querySelector(`#tab-${k}`).setAttribute("aria-selected", String(k === which));
     }
-    sub.textContent = which === "radio" ? `${RADIO.length} Supercars podcasts` : fresh ? `Top ${st.length} · last 24 hours` : "Supercars news";
+    sub.textContent = which === "radio" ? `${RADIO.length} Supercars podcasts` : fresh ? (today ? `Top ${st.length} · last 24 hours` : `Latest · ${new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/London", weekday: "short", day: "numeric", month: "short" }).format(new Date(day.updated))}`) : "Supercars news";
   };
   box.querySelector("#tab-news").addEventListener("click", () => show("news"));
   box.querySelector("#tab-radio").addEventListener("click", () => show("radio"));

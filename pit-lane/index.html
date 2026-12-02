@@ -77,9 +77,13 @@ function render(q) {
   document.getElementById("days").innerHTML = html || `<p class="empty">No stories match “${esc(q)}”.</p>`;
   document.getElementById("count").textContent = q ? `${shown} ${shown === 1 ? "story" : "stories"} found` : `${DAYS.length} ${DAYS.length === 1 ? "day" : "days"} in the archive`;
 }
-fetch("/pit-lane/pit-lane.json", { cache: "no-cache" })
-  .then(r => r.json())
-  .then(d => { DAYS = d.days || []; render(""); })
+// Last 30 days live in pit-lane.json; older days in archive.json.
+Promise.all(["/pit-lane/pit-lane.json", "/pit-lane/archive.json"].map(u => fetch(u, { cache: "no-cache" }).then(r => r.ok ? r.json() : { days: [] }).catch(() => ({ days: [] }))))
+  .then(([live, old]) => {
+    const seen = new Set(), all = [...(live.days || []), ...(old.days || [])].filter(d => !seen.has(d.date) && seen.add(d.date));
+    if (!all.length) throw new Error("empty");
+    DAYS = all.sort((a, b) => b.date.localeCompare(a.date)); render("");
+  })
   .catch(() => { document.getElementById("days").innerHTML = `<p class="empty">The archive couldn't load. Check your connection and refresh the page.</p>`; });
 document.getElementById("q").addEventListener("input", e => render(e.target.value));
 </script>
