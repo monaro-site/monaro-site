@@ -404,13 +404,6 @@ td.num, th.num { text-align: right; }
 .dots i { width: 12px; height: 12px; border-radius: 2px; background: var(--s1); }
 .dots i.pole { background: transparent; border: 2px solid var(--s1); }
 .dots i.fl { background: var(--fl); border-radius: 50%; }
-.makes-list details summary { list-style: none; cursor: pointer; }
-.makes-list details summary::-webkit-details-marker { display: none; }
-.makes-list .caret { display: inline-block; margin-left: 4px; color: var(--ink-2); transition: transform .15s; }
-.makes-list details[open] .caret { transform: rotate(90deg); }
-.makes-list .who-won { display: grid; gap: 6px; margin: 8px 0 4px; }
-.makes-list .who-won .bar-row { color: var(--ink-2); }
-.makes-list .who-won .lab { padding-left: 14px; }
 
 /* Tracks */
 .tracks { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 12px; }
@@ -438,9 +431,6 @@ td.num, th.num { text-align: right; }
 .build-card summary { cursor: pointer; font: 500 12px/1 var(--font-data); text-transform: uppercase; letter-spacing: .08em; color: #ff8a80; }
 .spec { display: grid; gap: 10px; margin-top: 12px; font: 400 12.5px/1.5 var(--font-data); color: #d6d7d1; }
 .spec b { display: block; font-weight: 600; color: #f2f2ee; text-transform: uppercase; letter-spacing: .08em; font-size: 11px; }
-.progress { display: grid; gap: 8px; }
-.progress div { display: grid; grid-template-columns: 1fr auto; gap: 4px 10px; font: 400 13px/1 var(--font-data); }
-.progress div::after { content: ""; grid-column: 1 / -1; height: 6px; border-radius: 3px; background: linear-gradient(90deg, var(--accent) var(--p), rgba(255,255,255,.12) var(--p)); }
 .posts { display: grid; gap: 14px; align-content: start; }
 .post { background: var(--surface); border: 1px solid var(--line); border-radius: 4px; padding: 18px; display: grid; gap: 8px; }
 .post .date { font: 400 12px/1 var(--font-data); color: var(--muted); }
@@ -639,7 +629,7 @@ footer .wrap { display: grid; gap: 8px; }
       <div class="panel w12">
         <div style="display:grid;gap:6px">
           <h3>Championship position, round by round</h3>
-          <p class="sub">Pick up to four drivers to trace. Lines climb when a driver gains places in the standings. Round 1 isn't shown because the official after-Sydney table wasn't published in full; Feeney and Payne left Sydney tied on points.</p>
+          <p class="sub">Pick up to four drivers to trace. Lines climb when a driver gains places in the standings. The official after-Sydney table wasn't published in full, so Round 1 is worked out from the Sydney results and the points scale (Schedule D1). Feeney and Payne left Sydney tied on 259; Feeney is shown first on wins.</p>
         </div>
         <div class="chips" id="chips" role="group" aria-label="Highlight drivers"></div>
         <div class="chart-box" id="bump"></div>
@@ -657,21 +647,17 @@ footer .wrap { display: grid; gap: 8px; }
         <h3>Wins, poles and fastest laps</h3>
         <p class="sub" id="wins-sub">Filled squares are race wins, outlined squares are pole positions and purple dots are fastest laps.</p>
         <div id="wins"></div>
+        <p class="sub" id="makes-line" style="margin-top:10px"></p>
       </div>
-      <div class="panel w6">
+      <div class="panel w12">
         <h3>Team performance</h3>
         <p class="sub">The official final teams' championship, with race wins: Grove Racing are the 2026 teams' champions, 218 points clear of Triple Eight. Team points don't reset for the Finals. Walkinshaw TWG lost 50 points and Blanchard 30 for Race 32 refuelling breaches at the Gold Coast. Each team runs two cars. Jackson Walls and Macauley Jones are single-car entries, so they score as teams of their own.</p>
         <div class="tbl-wrap" id="teams"></div>
       </div>
-      <div class="panel w6">
-        <h3>Manufacturers</h3>
-        <p class="sub">Ford wrapped up the 2026 manufacturers' title at Perth. Wins by make, tap one to see who won them:</p>
-        <div class="bars makes-list" id="makes"></div>
-      </div>
       <div class="panel w12">
         <h3>Full standings</h3>
         <div class="tbl-wrap" id="standings"></div>
-        <p class="sub" style="margin-top:8px">Final standings. The top four are the Grand Finalists, on 5,000 plus their Sandown bonus and Adelaide points. Fifth to seventh went out at Sandown and are on their Sandown total plus Adelaide points, and eighth to tenth went out at the Gold Coast and are on 3,000 plus their Gold Coast, Sandown and Adelaide points (my sums). The other 14 carry on with their regular points, including all seven Finals races.</p>
+        <p class="sub" style="margin-top:8px">Official final standings. The top four are the Grand Finalists, on 5,000 plus their Sandown bonus and Adelaide points. Everyone else is on regular points: their total after Bathurst plus everything they scored in the seven Finals races. That includes the six finalists knocked out at the Gold Coast and Sandown, which is why Andre Heimgartner finishes 10th, ahead of Jack Le Brocq. Bathurst co-driver points count, so Jarrod Hughes includes his Race 30 points with Jobe Stewart.</p>
       </div>
     </div>
   </div>
@@ -685,7 +671,7 @@ footer .wrap { display: grid; gap: 8px; }
       <p>Every venue on the 2026 calendar, from a 2.4 km bullring in Tasmania to the 6.2 km Mountain, plus Phillip Island, which returns in 2027.</p>
     </div>
     <div class="tracks" id="track-list"></div>
-    <p class="sources" style="margin-top:16px">Lap lengths and turn counts are for the layout Supercars uses, from each circuit's Wikipedia page, linked on its card. 2025 winners from <a href="https://www.supercars.com/results/2025/supercars" target="_blank" rel="noopener">supercars.com</a>. Phillip Island's return and Adelaide's 2027 layout from supercars.com (<a href="https://www.supercars.com/news/supercars-news-2026-phillip-island-deal-confirmed-finals-round-contract-length-victorian-government" target="_blank" rel="noopener">Phillip Island deal</a>, <a href="https://www.supercars.com/news/supercars-news-2026-adelaide-street-circuit-revealed-motogp-track-design-layout-renders-images" target="_blank" rel="noopener">Adelaide circuit plans</a>). Track maps traced from <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a>, north at the top; the red bar marks start/finish and the arrow shows the direction of travel.</p>
+    <p class="sources" style="margin-top:16px">Lap lengths and turn counts are for the layout Supercars uses, from each circuit's Wikipedia page, linked on its card. "Last time here" is worked out from the race results on this site. Phillip Island's return and Adelaide's 2027 layout from supercars.com (<a href="https://www.supercars.com/news/supercars-news-2026-phillip-island-deal-confirmed-finals-round-contract-length-victorian-government" target="_blank" rel="noopener">Phillip Island deal</a>, <a href="https://www.supercars.com/news/supercars-news-2026-adelaide-street-circuit-revealed-motogp-track-design-layout-renders-images" target="_blank" rel="noopener">Adelaide circuit plans</a>). Track maps traced from <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a>, north at the top; the red bar marks start/finish and the arrow shows the direction of travel.</p>
   </div>
 </section>
 
@@ -763,12 +749,6 @@ footer .wrap { display: grid; gap: 8px; }
           <p class="quote" style="margin-top:12px">"On UK roads it makes people stop and stare." Top Gear, March 2005</p>
           <p class="sources" style="margin-top:8px;color:#9a9d98">Source: Vauxhall Monaro VXR UK brochure, 2005.</p>
         </details>
-        <div class="progress">
-          <div style="--p:0%">Bodywork &amp; paint<span>—</span></div>
-          <div style="--p:0%">Engine bay<span>—</span></div>
-          <div style="--p:0%">Interior<span>—</span></div>
-          <div style="--p:0%">Wheels &amp; stance<span>—</span></div>
-        </div>
         <p class="follow-build">Follow the build by email. <a href="#updates">Get updates</a></p>
       </aside>
       <div class="posts" id="posts"></div>
@@ -1015,8 +995,9 @@ const SRC = {"14": [["V8 Sleuth: Kostecki wins Adelaide opener", "https://www.v8
 // fill winners from classifications
 R.forEach(ev => ev.races.forEach(x => { const o = x.full || x.top || x.pod; if (o && !x.w) x.w = o[0]; }));
 
-// Championship order after each round (R2..R10). R10 is official top 14 only.
+// Championship order after each round. R1 is my sums from the Sydney classifications and Schedule D1 (Feeney and Payne tied on 259; Feeney ahead on wins). R10 is official top 14 only.
 const ORDER = {
+ 1:["Feeney","Payne","Waters","DePasquale","Kostecki","Wood","LeBrocq","Reynolds","Randle","Hill","Golding","Cameron","Allen","Mostert","Brown","Bates","Heimgartner","Gray","Jones","Fraser","Walls","Ojeda","Stewart","Murray"],
  2:["Kostecki","Waters","Feeney","Payne","DePasquale","LeBrocq","Wood","Allen","Golding","Mostert","Randle","Reynolds","Brown","Hill","Heimgartner","Ojeda","Jones","Fraser","Cameron","Gray","Walls","Bates","Stewart","Murray"],
  3:["Kostecki","Feeney","Payne","Waters","Wood","DePasquale","Mostert","LeBrocq","Brown","Golding","Allen","Randle","Reynolds","Hill","Heimgartner","Ojeda","Jones","Cameron","Fraser","Gray","Bates","Walls","Murray","Stewart"],
  4:["Feeney","Kostecki","Payne","Waters","Allen","Wood","DePasquale","Golding","Brown","LeBrocq","Mostert","Randle","Heimgartner","Ojeda","Hill","Reynolds","Bates","Fraser","Jones","Cameron","Gray","Murray","Walls","Stewart"],
@@ -1043,21 +1024,22 @@ ORDER[12] = FINALS.concat(Object.keys(PTS12));
 // Finals points after Sandown (supercars.com): the seven restarted on 4,000 plus their Gold Coast bonus (rule D14.4.2). Feeney ranks ahead of Mostert on the Race 34 tie-break.
 const FIN13 = {Payne:4438,Kostecki:4317,Feeney:4302,Mostert:4302,DePasquale:4285,Waters:4231,Brown:4188};
 const FINALS13 = Object.keys(FIN13);
-// Eliminated at the Gold Coast: 3,000 plus Gold Coast points plus Sandown points (Schedule D1), my sums.
-const OUT12 = {Wood:3281,Allen:3205,LeBrocq:3183};
+// Eliminated at the Gold Coast: once out, a finalist drops back to regular points, their Bathurst total plus Schedule D1 points from Races 31 to 34 (the basis the official final table uses), my sums.
+const OUT12 = {Allen:2270,Wood:1889,LeBrocq:1709};
 // The rest: previous total plus Races 33 and 34 (Schedule D1). Cameron didn't finish Race 33 and scored nothing.
 const PTS13 = {Heimgartner:1805,Golding:1679,Randle:1631,Ojeda:1599,Reynolds:1369,Bates:1296,Murray:1295,Hill:1219,Gray:1151,Cameron:1036,Jones:962,Walls:835,Stewart:830,Fraser:788,Hughes:167};
-ORDER[13] = FINALS13.concat(Object.keys(OUT12), Object.keys(PTS13));
+const byPts = o => Object.keys(o).sort((a, b) => o[b] - o[a]);
+ORDER[13] = FINALS13.concat(byPts({...OUT12, ...PTS13}));
 // Final points after the Grand Final (supercars.com): the four restarted on 5,000 plus their Sandown bonus (rule D14.4.3). Feeney champion.
 const FIN14 = {Feeney:5388,Payne:5345,Kostecki:5285,Mostert:5128};
 const FINALS14 = Object.keys(FIN14);
-// Eliminated at Sandown and the Gold Coast: their previous total plus Races 35 to 37 (Schedule D1, official classifications), my sums.
-const OUT13 = {Waters:4451,DePasquale:4373,Brown:4210};
-const OUT12F = {Wood:3479,Allen:3443,LeBrocq:3243};
-const PTS14 = {Heimgartner:1954,Ojeda:1759,Randle:1751,Golding:1679,Murray:1455,Reynolds:1446,Bates:1400,Hill:1349,Gray:1193,Cameron:1052,Jones:1021,Stewart:904,Walls:877,Fraser:788,Hughes:279};
-ORDER[14] = FINALS14.concat(Object.keys(OUT13), Object.keys(OUT12F), Object.keys(PTS14));
+// Knocked-out finalists and the rest: official final points (supercars.com standings, 2 Dec 2026). Knocked-out finalists drop back to regular points, so Heimgartner (10th) finishes ahead of Le Brocq.
+const OUT13 = {Waters:2624,Brown:2454,DePasquale:2372};
+const OUT12F = {Allen:2508,Wood:2087,LeBrocq:1769};
+const PTS14 = {Heimgartner:1964,Ojeda:1759,Randle:1751,Golding:1679,Murray:1455,Reynolds:1446,Bates:1400,Hill:1349,Gray:1168,Cameron:1008,Jones:1021,Stewart:904,Walls:877,Fraser:788,Hughes:466};
+ORDER[14] = FINALS14.concat(byPts({...OUT13, ...OUT12F, ...PTS14}));
 // Fastest lap in each race, from the official classifications on supercars.com (driver with the lowest best lap)
-const FASTEST = {1:"Ojeda",2:"Golding",3:"Murray",4:"Kostecki",5:"Allen",6:"Allen",7:"Payne",8:"Wood",9:"Feeney",10:"Wood",11:"Payne",12:"Payne",13:"Payne",14:"Feeney",15:"Ojeda",16:"Feeney",17:"Golding",18:"Mostert",19:"DePasquale",20:"Kostecki",21:"LeBrocq",22:"Murray",23:"Feeney",24:"Feeney",25:"Allen",26:"Feeney",27:"Brown",28:"Kostecki",29:"Brown",30:"Kostecki",31:"Heimgartner",32:"Mostert"};
+const FASTEST = {1:"Ojeda",2:"Golding",3:"Murray",4:"Kostecki",5:"Allen",6:"Allen",7:"Payne",8:"Wood",9:"Feeney",10:"Wood",11:"Payne",12:"Payne",13:"Payne",14:"Feeney",15:"Ojeda",16:"Feeney",17:"Golding",18:"Mostert",19:"DePasquale",20:"Kostecki",21:"LeBrocq",22:"Murray",23:"Feeney",24:"Feeney",25:"Allen",26:"Feeney",27:"Brown",28:"Kostecki",29:"Brown",30:"Kostecki",31:"Heimgartner",32:"Mostert",33:"Payne",34:"Mostert",35:"Wood",36:"Feeney",37:"Feeney"};
 const FL = {};
 Object.values(FASTEST).forEach(k => FL[k] = (FL[k] || 0) + 1);
 const POLES = {Payne:10,Feeney:8,Kostecki:6,Waters:3,Wood:3,Brown:2,DePasquale:1,Mostert:1,Heimgartner:1,Golding:1,Bates:1};
@@ -1363,7 +1345,7 @@ $("#tiles").innerHTML = [
 ].map(([b, s]) => `<div class="tile"><b class="mono" style="font-family:var(--font-display)">${b}</b><span>${s}</span></div>`).join("");
 
 // Bump chart
-const ROUNDS = [2,3,4,5,6,7,8,9,10,11,12,13,14];
+const ROUNDS = [1,2,3,4,5,6,7,8,9,10,11,12,13,14];
 const ALL = ORDER[9];
 let sel = ["Payne","Feeney","Kostecki","Allen"];
 const SLOTS = ["--s1","--s2","--s3","--s4"];
@@ -1382,9 +1364,9 @@ function drawChips() {
 }
 function drawBump() {
   const W = 900, H = 520, L = 40, Rt = 130, T = 26, B = 30;
-  const x = r => L + (r - 2) * (W - L - Rt) / 12;
+  const x = r => L + (r - 1) * (W - L - Rt) / 13;
   const y = p => T + (p - 1) * (H - T - B) / 23;
-  let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Championship position after each round from round 2 to round 14">`;
+  let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Championship position after each round from round 1 to round 14">`;
   [1,5,10,15,20,24].forEach(p => s += `<line x1="${L}" x2="${W - Rt}" y1="${y(p)}" y2="${y(p)}" stroke="var(--line)" stroke-width="1"/><text x="${L - 10}" y="${y(p) + 4}" text-anchor="end">P${p}</text>`);
   // Cut lines: top 10 make the Finals, top 7 survive the Gold Coast, top 4 survive Sandown.
   [[10, "Finals cut"], [7, "Gold Coast cut"], [4, "Sandown cut"]].forEach(([n, label]) => { const cy = (y(n) + y(n + 1)) / 2;
@@ -1436,12 +1418,10 @@ Object.entries(D).forEach(([k, d]) => { T[d.team] = T[d.team] || {make: d.make, 
 const tlist = Object.entries(T).sort((a, b) => b[1].pts - a[1].pts);
 $("#teams").innerHTML = `<table><thead><tr><th class="num">Pos</th><th>Team</th><th class="num">Wins</th><th class="num">Points</th></tr></thead><tbody>${tlist.map(([n, t], i) => `<tr><td class="num">${i + 1}</td><td><span class="make ${t.make}"></span>${n}<br><span class="muted small">${t.drivers.join(", ")}</span></td><td class="num">${t.wins}</td><td class="num">${t.pts.toLocaleString()}</td></tr>`).join("")}</tbody></table>`;
 
-// Makes
-const M = {Ford: 0, Toyota: 0, Chevrolet: 0}, MW = {Ford: {}, Toyota: {}, Chevrolet: {}};
-R.forEach(ev => ev.done && ev.races.forEach(x => { if (!x.w) return; const m = carAt(x.w, ev.r).make || D[x.w].make; M[m]++; MW[m][x.w] = (MW[m][x.w] || 0) + 1; }));
-const makeCol = m => `var(--${m === "Chevrolet" ? "chev" : m.toLowerCase()})`;
-$("#makes").innerHTML = Object.entries(M).map(([m, w]) => `<details><summary class="bar-row"><span class="lab"><span class="make ${m}"></span>${m}<span class="caret">▸</span></span><span class="track"><span class="fill" style="width:${w / races.length * 100}%;background:${makeCol(m)}"></span></span><span class="val">${w}</span></summary><div class="who-won">${Object.entries(MW[m]).sort((a, b) => b[1] - a[1]).map(([k, n]) => `<div class="bar-row"><span class="lab">${ln(k)}</span><span class="dots">${`<i style="background:${makeCol(m)}"></i>`.repeat(n)}</span><span class="val">${n}</span></div>`).join("")}</div></details>`).join("") +
-  `<p class="small muted">Ford Mustang, Toyota GR Supra and Chevrolet Camaro. ${M.Ford} of ${races.length} wins have gone to a Mustang.</p>`;
+// Makes: one line under the wins panel
+const M = {Ford: 0, Toyota: 0, Chevrolet: 0};
+R.forEach(ev => ev.done && ev.races.forEach(x => { if (!x.w) return; M[carAt(x.w, ev.r).make || D[x.w].make]++; }));
+$("#makes-line").innerHTML = `<b>By make:</b> Ford ${M.Ford}, Toyota ${M.Toyota}, Chevrolet ${M.Chevrolet} of the ${races.length} races. Ford wrapped up the 2026 manufacturers' title at Perth with five rounds to spare.`;
 
 // Standings
 const st = ORDER[14];
@@ -1449,7 +1429,7 @@ $("#standings").innerHTML = `<table><thead><tr><th class="num">Pos</th><th>Car</
   const p10 = FIN14[k] || OUT13[k] || OUT12F[k] || PTS14[k], p9 = ORDER[13].indexOf(k) + 1;
   const mv = p9 ? p9 - (i + 1) : null;
   const mvTxt = mv == null ? "—" : mv === 0 ? "–" : mv > 0 ? `<span style="color:var(--good)">▲ ${mv}</span>` : `<span style="color:var(--accent)">▼ ${-mv}</span>`;
-  return `<tr${i === 3 || i === 6 || i === 9 ? ' style="border-bottom:2px dashed var(--accent)"' : ""}><td class="num">${i + 1}</td><td>#${D[k].no}</td><td><span class="make ${D[k].make}"></span>${D[k].n}</td><td>${teamNow(k)}</td><td class="num">${p10.toLocaleString()}</td><td class="num">${WINS[k] || 0}</td><td class="num">${POLES[k] || 0}</td><td class="num">${mvTxt}</td></tr>`;
+  return `<tr${i === 3 ? ' style="border-bottom:2px dashed var(--accent)"' : ""}><td class="num">${i + 1}</td><td>#${D[k].no}</td><td><span class="make ${D[k].make}"></span>${D[k].n}</td><td>${teamNow(k)}</td><td class="num">${p10.toLocaleString()}</td><td class="num">${WINS[k] || 0}</td><td class="num">${POLES[k] || 0}</td><td class="num">${mvTxt}</td></tr>`;
 }).join("")}</tbody></table>`;
 
 
@@ -1701,9 +1681,9 @@ function wins26(i) {
   else if (e.length === 1) t = `${e[0][0]} won ${won.length === 2 ? "both" : "all " + nWord(won.length)}`;
   else if (e.every(([, k]) => k === 1)) t = e.map(([n]) => n).join(", ").replace(/, ([^,]*)$/, " and $1") + " won one each";
   else t = e.map(([n, k], j) => j ? `${n} ${nWord(k)}` : `${n} won ${nWord(k)}`).join(", ");
-  return `<div class="w25"><span>2026 winners</span>${t}</div>`;
+  return `<div class="w25"><span>Last time here · 2026</span>${t}</div>`;
 }
-$("#track-list").innerHTML = TR.map(([n, l, len, hist, p, turns, w25, wl], i) => `<article class="track-card"><svg class="track-map" viewBox="0 0 320 150" role="img" aria-label="Map of ${n}">${TRMAP[i]}</svg><h3>${n}</h3><div class="facts"><span>${l}</span><span>Lap <b>${len}</b></span><span><b>${turns}</b> turns</span><span><b>${hist}</b></span><a href="https://en.wikipedia.org/wiki/${TRWIKI[i]}" target="_blank" rel="noopener">Wikipedia</a></div><p>${p}</p>${wins26(i)}<div class="w25"><span>${wl || "2025 winners"}</span>${w25}</div>${TDLINK[n] ? `<a class="td-link" href="${TDLINK[n]}">Read the Teardown →</a>` : ""}</article>`).join("");
+$("#track-list").innerHTML = TR.map(([n, l, len, hist, p, turns, w25, wl], i) => `<article class="track-card"><svg class="track-map" viewBox="0 0 320 150" role="img" aria-label="Map of ${n}">${TRMAP[i]}</svg><h3>${n}</h3><div class="facts"><span>${l}</span><span>Lap <b>${len}</b></span><span><b>${turns}</b> turns</span><span><b>${hist}</b></span><a href="https://en.wikipedia.org/wiki/${TRWIKI[i]}" target="_blank" rel="noopener">Wikipedia</a></div><p>${p}</p>${wins26(i) || `<div class="w25"><span>${wl || "Last time here"}</span>${w25}</div>`}${TDLINK[n] ? `<a class="td-link" href="${TDLINK[n]}">Read the Teardown →</a>` : ""}</article>`).join("");
 </script>
 
 
