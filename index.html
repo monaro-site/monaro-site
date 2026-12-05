@@ -396,10 +396,33 @@ td.num, th.num { text-align: right; }
 .bar-row.cut .fill { background: var(--axis); }
 .bar-row .val { text-align: right; color: var(--ink-2); }
 .cutline { font: 500 11px/1 var(--font-data); letter-spacing: .1em; text-transform: uppercase; color: var(--accent); border-top: 1px dashed var(--accent); padding-top: 6px; }
-.tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
-.tile { background: var(--surface); border: 1px solid var(--line); border-radius: 4px; padding: 14px; display: grid; gap: 4px; min-width: 0; }
-.tile b { font: 800 34px/1 var(--font-display); }
-.tile span { font-size: 13px; color: var(--ink-2); }
+.fp-panel { background: var(--tarmac); color: var(--tarmac-ink); border-radius: 4px; padding: 20px 18px; display: grid; gap: 16px; margin-bottom: 16px; }
+.fp-head { display: grid; gap: 8px; }
+.fp-head h3 { font-size: clamp(28px, 4vw, 38px); }
+.fp-head p { color: #c9cbc6; font-size: 14.5px; }
+.fp-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.fp-one { grid-template-columns: minmax(0, 1fr); max-width: 420px; }
+@media (max-width: 960px) { .fp-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .fp-grid { grid-template-columns: minmax(0, 1fr); } }
+.fp-card { border: 1px solid #33373c; border-radius: 3px; padding: 12px; display: grid; gap: 6px; min-width: 0; }
+.fp-card .top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.fp-card h4 { margin: 0; font: 800 24px/1 var(--font-display); text-transform: uppercase; }
+.fp-card .res { font: 500 11.5px/1.2 var(--font-data); color: #a7aaa4; }
+.fp-card svg { width: 100%; height: auto; display: block; max-width: 360px; margin: 0 auto; }
+.fp-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; }
+.fp-stats div { display: grid; gap: 2px; }
+.fp-stats b { font: 800 21px/1 var(--font-display); }
+.fp-stats span { font: 400 10px/1.2 var(--font-data); color: #a7aaa4; text-transform: uppercase; letter-spacing: .06em; }
+.fp-key { display: flex; flex-wrap: wrap; gap: 6px 18px; font: 400 12px/1.3 var(--font-data); color: #a7aaa4; }
+.fp-key i { display: inline-block; width: 10px; height: 10px; margin-right: 6px; vertical-align: -1px; font-style: normal; }
+.fp-key i.w { background: #f2f2ee; border-radius: 50%; }
+.fp-key i.r { border: 1px solid #6a6e72; border-radius: 50%; }
+.fp-key i.x { width: auto; color: #f2f2ee; font-weight: 600; vertical-align: 0; }
+.fp-pick { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.fp-pick label { font: 600 12px/1 var(--font-data); letter-spacing: .08em; text-transform: uppercase; color: #a7aaa4; }
+.fp-pick select { font: 500 15px var(--font-body); padding: 8px 10px; background: var(--tarmac); color: var(--tarmac-ink); border: 1px solid #3a3e43; border-radius: 3px; }
+.fp-call { border-left: 3px solid #e5483d; padding: 2px 0 2px 12px; font-size: 15px; color: #e4e5e0; }
+.fp-call b { color: #ff8a80; font-weight: 600; }
 .dots { display: flex; gap: 3px; flex-wrap: wrap; }
 .dots i { width: 12px; height: 12px; border-radius: 2px; background: var(--s1); }
 .dots i.pole { background: transparent; border: 2px solid var(--s1); }
@@ -515,7 +538,6 @@ footer .wrap { display: grid; gap: 8px; }
   .panel.w7, .panel.w5, .panel.w6 { grid-column: span 12; }
   .leaderboard { grid-template-columns: repeat(2, 1fr); }
   .leaderboard div:last-child { grid-column: span 2; }
-  .tiles { grid-template-columns: repeat(2, 1fr); }
   .phases { grid-template-columns: 1fr; }
   .brand { font-size: 22px; }
   .updates .wrap { grid-template-columns: 1fr; }
@@ -624,7 +646,17 @@ footer .wrap { display: grid; gap: 8px; }
       <p>Championship position after every round, the final points table, and who won what across all 37 races.</p>
       <p><a href="/predictor/" style="color:var(--accent);font-weight:600">Finals predictor: who wins the title? →</a></p>
     </div>
-    <div class="tiles" id="tiles" style="margin-bottom:16px"></div>
+    <div class="fp-panel" id="fingerprint">
+      <div class="fp-head">
+        <h3>Season Fingerprint</h3>
+        <p>All 37 races go round the dial like a clock, Sydney at 12 o'clock and Adelaide just before it. The further a spike reaches out, the better the finish: the outer ring is a win, the centre is last. Every driver ends up with a shape nobody else has.</p>
+      </div>
+      <div class="fp-grid" id="fp-four"></div>
+      <div class="fp-key"><span><i class="w"></i>Race win</span><span><i class="x">×</i>Didn't finish or wasn't classified</span><span><i class="r"></i>Rings: P1, P5, P10, P20</span><span>Numbers round the edge are rounds</span></div>
+      <div class="fp-pick"><label for="fp-sel">Pick any driver</label><select id="fp-sel"></select></div>
+      <div class="fp-grid fp-one" id="fp-one"></div>
+      <p class="fp-call" id="fp-call"></p>
+    </div>
     <div class="stats-grid">
       <div class="panel w12">
         <div style="display:grid;gap:6px">
@@ -1337,12 +1369,74 @@ addEventListener("hashchange", () => { const ev = fromHash(); if (ev) { showRoun
 // Tiles
 const races = R.flatMap(e => e.done ? e.races : []);
 const winners = Object.keys(WINS).length;
-$("#tiles").innerHTML = [
-  [`${races.length}/37`, "races completed"],
-  [winners, "different race winners"],
-  ["43", "points between champion Feeney and Payne at the end"],
-  [`${WINS.Kostecki}`, "wins for Kostecki, the most of anyone"],
-].map(([b, s]) => `<div class="tile"><b class="mono" style="font-family:var(--font-display)">${b}</b><span>${s}</span></div>`).join("");
+// Season Fingerprint: each driver's 37 finishes round a dial. Built from the race classifications above, so it needs no upkeep.
+const FP_COL = { Feeney: "#ff5a4e", Payne: "#f2b705", Kostecki: "#ff8f3a", Mostert: "#4aa8ff" };
+const FP_TEAM = { "Triple Eight": "#ff7a6e", "Grove Racing": "#e6c34a", "Dick Johnson Racing": "#ffa65c", "Walkinshaw TWG Racing": "#6cb8ff",
+  "Tickford Racing": "#7dd36f", "Team 18": "#f5e27a", "Brad Jones Racing": "#ff8fa8", "Brad Jones Racing (96)": "#ff8fa8", "Blanchard Racing Team": "#5fd0ff",
+  "Erebus Motorsport": "#c69bff", "PremiAir Racing": "#ff6f8a", "Matt Stone Racing": "#a8e87c", "SCT Motorsport": "#c4c8cc" };
+const fpCol = k => FP_COL[k] || FP_TEAM[D[k].team] || "#cfd2cc";
+const FP_RACES = R.flatMap(ev => ev.done ? ev.races.map(x => ({ x, r: ev.r })) : []);
+const FP_ROUNDS = R.filter(ev => ev.done).map(ev => ev.races.length);
+// Per race: position (1..), "nc" for a non-finisher, or null if the driver wasn't entered.
+const fpPos = k => FP_RACES.map(({ x }) => {
+  const i = (x.full || []).indexOf(k);
+  if (i >= 0) return i + 1;
+  return (x.dnf || []).some(d => d.split(" ")[0] === k) ? "nc" : null;
+});
+function fpStats(p) {
+  const fin = p.filter(v => typeof v === "number");
+  return { wins: fin.filter(v => v === 1).length, pods: fin.filter(v => v <= 3).length, top10: fin.filter(v => v <= 10).length,
+    avg: fin.length ? fin.reduce((a, b) => a + b, 0) / fin.length : 0, nc: p.filter(v => v === "nc").length, starts: p.filter(v => v !== null).length };
+}
+function fpSVG(k) {
+  const p = fpPos(k), c = fpCol(k), N = p.length, MAXP = 24, cx = 200, cy = 200, R0 = 26, R1 = 158;
+  const rad = v => typeof v === "number" ? R0 + (R1 - R0) * (MAXP + 1 - Math.min(v, MAXP)) / MAXP : R0;
+  const pt = (i, r) => { const a = i / N * Math.PI * 2 - Math.PI / 2; return [cx + r * Math.cos(a), cy + r * Math.sin(a)]; };
+  const f = n => n.toFixed(1), path = pts => pts.map((q, j) => (j ? "L" : "M") + f(q[0]) + " " + f(q[1])).join(" ");
+  let s = `<svg viewBox="0 0 400 400" role="img" aria-label="Season fingerprint for ${D[k].n}">`;
+  [1, 5, 10, 20].forEach(v => s += `<circle cx="${cx}" cy="${cy}" r="${f(rad(v))}" fill="none" stroke="#3a3e43" stroke-width="${v === 1 ? 1.2 : .8}"${v === 1 ? "" : ' stroke-dasharray="2 4"'}/>`);
+  [[1, "P1"], [10, "P10"]].forEach(([v, t]) => s += `<text x="${cx + 4}" y="${f(cy - rad(v) - 4)}" fill="#8c908a" font-family="IBM Plex Mono, monospace" font-size="10">${t}</text>`);
+  let idx = 0;
+  FP_ROUNDS.forEach((n, ri) => {
+    const [x1, y1] = pt(idx - .5, R0 - 6), [x2, y2] = pt(idx - .5, R1 + 12), [lx, ly] = pt(idx + (n - 1) / 2, R1 + 24);
+    s += `<line x1="${f(x1)}" y1="${f(y1)}" x2="${f(x2)}" y2="${f(y2)}" stroke="#2c3035"/><text x="${f(lx)}" y="${f(ly)}" fill="#8c908a" font-family="IBM Plex Mono, monospace" font-size="10" text-anchor="middle" dominant-baseline="middle">${ri + 1}</text>`;
+    idx += n;
+  });
+  // Body: runs of races entered (non-finishers sit at the centre); a gap only where the driver wasn't in the race.
+  const segs = []; let cur = [];
+  p.forEach((v, i) => { if (v !== null) cur.push(i); else { if (cur.length) segs.push(cur); cur = []; } });
+  if (cur.length) segs.push(cur);
+  p.forEach((v, i) => { if (typeof v === "number") { const [a, b] = pt(i, R0), [x, y] = pt(i, rad(v)); s += `<line x1="${f(a)}" y1="${f(b)}" x2="${f(x)}" y2="${f(y)}" stroke="${c}" stroke-opacity=".35" stroke-width="2"/>`; } });
+  if (segs.length === 1 && segs[0].length === N) s += `<path d="${path(p.map((v, i) => pt(i, rad(v))))}Z" fill="${c}" fill-opacity=".22" stroke="${c}" stroke-width="2" stroke-linejoin="round"/>`;
+  else segs.forEach(seg => {
+    const outer = seg.map(i => pt(i, rad(p[i]))), inner = seg.slice().reverse().map(i => pt(i, R0));
+    s += `<path d="${path(outer.concat(inner))}Z" fill="${c}" fill-opacity=".22"/>`;
+    if (seg.length > 1) s += `<path d="${path(outer)}" fill="none" stroke="${c}" stroke-width="2" stroke-linejoin="round"/>`;
+  });
+  p.forEach((v, i) => {
+    if (v === 1) { const [x, y] = pt(i, rad(1)); s += `<circle cx="${f(x)}" cy="${f(y)}" r="4.5" fill="#f2f2ee" stroke="${c}" stroke-width="1.5"/>`; }
+    if (v === "nc") { const [x, y] = pt(i, R0 + 7); s += `<text x="${f(x)}" y="${f(y)}" fill="#f2f2ee" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="600" text-anchor="middle" dominant-baseline="middle">×</text>`; }
+  });
+  s += `<circle cx="${cx}" cy="${cy}" r="${R0 - 8}" fill="none" stroke="#3a3e43"/><text x="${cx}" y="${cy + 1}" fill="#f2f2ee" font-family="Big Shoulders Display, sans-serif" font-weight="800" font-size="15" text-anchor="middle" dominant-baseline="middle">2026</text>`;
+  return s + "</svg>";
+}
+function fpCard(k) {
+  const st = fpStats(fpPos(k)), pos = ORDER[14].indexOf(k) + 1;
+  const res = k === "Feeney" ? "Champion" : pos ? `${pos}${["th", "st", "nd", "rd"][(pos % 100 > 10 && pos % 100 < 14) || pos % 10 > 3 ? 0 : pos % 10]} in the title` : teamNow(k);
+  return `<div class="fp-card"><div class="top"><h4 style="color:${fpCol(k)}">${ln(k)}</h4><span class="res">${res} · ${st.starts} starts</span></div>${fpSVG(k)}
+    <div class="fp-stats"><div><b>${st.wins}</b><span>Wins</span></div><div><b>${st.pods}</b><span>Podiums</span></div><div><b>${st.top10}</b><span>Top 10s</span></div><div><b>${st.avg.toFixed(1)}</b><span>Avg finish</span></div></div></div>`;
+}
+const FP_FOUR = FINALS14;
+$("#fp-four").innerHTML = FP_FOUR.map(fpCard).join("");
+const fpSel = $("#fp-sel");
+fpSel.innerHTML = Object.keys(D).filter(k => !FP_FOUR.includes(k)).sort((a, b) => ln(a).localeCompare(ln(b))).map(k => `<option value="${k}">${D[k].n}</option>`).join("");
+fpSel.value = "Waters";
+const fpShow = () => { $("#fp-one").innerHTML = fpCard(fpSel.value); };
+fpSel.addEventListener("change", fpShow); fpShow();
+{ const fe = fpStats(fpPos("Feeney")), pa = fpStats(fpPos("Payne"));
+  $("#fp-call").innerHTML = `Put Payne next to Feeney. <b>Payne finished higher on average (${pa.avg.toFixed(1)} against ${fe.avg.toFixed(1)}) and took more podiums (${pa.pods} against ${fe.pods})</b>, yet Feeney is champion. The Finals reset the points three times, so the last races counted most: Feeney won both 250 km races in Adelaide while Payne was 4th and 10th. They're the last two spikes before 12 o'clock.`; }
+
+
 
 // Bump chart
 const ROUNDS = [1,2,3,4,5,6,7,8,9,10,11,12,13,14];
