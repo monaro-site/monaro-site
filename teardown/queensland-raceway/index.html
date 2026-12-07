@@ -115,5 +115,6 @@ const nat=box.querySelector('[data-s="native"]');if(!navigator.share)nat.hidden=
 box.querySelector('[data-s="ig"]').onclick=async()=>{if(navigator.share){navigator.share({title:t,url:u}).catch(()=>{});return}try{await navigator.clipboard.writeText(u);ok.textContent="Link copied: paste it into your Story link sticker or a DM"}catch(_){ok.textContent="Copy this link into your Story or a DM: "+u}};
 box.querySelector('[data-s="copy"]').onclick=async()=>{try{await navigator.clipboard.writeText(u);ok.textContent="Link copied"}catch(_){ok.textContent=u}};});
 </script>
+<script src="/xmas-hat.js" defer></script>
 </body>
 </html>
