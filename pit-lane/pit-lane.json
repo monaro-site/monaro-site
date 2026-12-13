@@ -2,6 +2,41 @@
  "about": "Pit Lane: the day's top 10 Supercars stories. Headlines and summaries are written for Monaro.co.uk; links go to the original stories. Newest day first. A link with \"archived\" points to a saved copy; \"gone\": true means the source removed the story. Only the last 30 days are kept here; older days move to archive.json.",
  "days": [
   {
+   "date": "2026-12-13",
+   "updated": "2026-12-13T07:10:00Z",
+   "stories": [
+    {
+     "h": "New rules for Gen3 Super2 testing and chassis",
+     "t": "Supercars will bring in testing rules next year for young drivers running Gen3 cars before they join Super2 in 2028. From then, Super2 chassis must have raced in the main series first.",
+     "pub": "2026-12-12T23:28:00Z",
+     "move": "New",
+     "links": [
+      {
+       "src": "Speedcafe",
+       "url": "https://speedcafe.com/supercars-news-2027-gen3-testing-rules-super2-driver-development-tim-edwards/"
+      },
+      {
+       "src": "V8 Sleuth",
+       "url": "https://www.v8sleuth.com.au/supercars-to-reinstate-chassis-rule-for-gen3-spec-super2/",
+       "label": "Chassis rule"
+      }
+     ]
+    },
+    {
+     "h": "DJR gives Kostecki a say in team's future",
+     "t": "Co-owner Ryan Story plans to bring Brodie Kostecki, signed to 2030, into management-level talks on the long-term direction of Dick Johnson Racing.",
+     "pub": "2026-12-13T03:55:00Z",
+     "move": "New",
+     "links": [
+      {
+       "src": "Speedcafe",
+       "url": "https://speedcafe.com/supercars-news-2026-dick-johnson-racing-brodie-kostecki-management-future-ryan-story-comments/"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-12",
    "updated": "2026-12-12T07:05:00Z",
    "stories": [
@@ -2185,72 +2220,6 @@
       {
        "src": "V8 Sleuth",
        "url": "https://www.v8sleuth.com.au/evennett-hints-at-full-grm-super2-season-in-2027/"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-11-13",
-   "updated": "2026-11-13T07:15:00Z",
-   "stories": [
-    {
-     "h": "Supercars plans 2027 format changes and tyre cut",
-     "t": "A draft sent to teams moves qualifying to Fridays at Super440 events, drops the super soft tyre and cuts each car's allocation by 104 tyres. Some teams are already pushing back on the size of the cut.",
-     "pub": "2026-11-13T02:48:00Z",
-     "move": "New",
-     "links": [
-      {
-       "src": "Speedcafe",
-       "url": "https://speedcafe.com/supercars-news-2027-calendar-race-formats-tyres-practice-qualifying-racing-explained-exclusive/"
-      }
-     ]
-    },
-    {
-     "h": "Triple Eight denies move for Payne",
-     "t": "Jamie Whincup rejected a newspaper report that Triple Eight is chasing Matt Payne for 2028, saying Feeney and Brown are both contracted until the end of 2029.",
-     "pub": "2026-11-12T18:55:00Z",
-     "move": "New",
-     "links": [
-      {
-       "src": "Speedcafe",
-       "url": "https://speedcafe.com/supercars-news-triple-eight-denies-matt-payne-interest-reports-jamie-whincup-reaction-nascar-grove-racing/"
-      }
-     ]
-    },
-    {
-     "h": "Moore stays on Kostecki's car for Adelaide",
-     "t": "DJR team manager Tom Moore, who stepped in as Kostecki's engineer at Bathurst, will keep the role for the Grand Final. Regular engineer George Commins stays in a performance role.",
-     "pub": "2026-11-13T02:00:00Z",
-     "move": "New",
-     "links": [
-      {
-       "src": "Supercars",
-       "url": "https://www.supercars.com/news/supercars-news-2026-brodie-kostecki-tom-moore-george-commins-adelaide-grand-final-djr-engineer-switch"
-      }
-     ]
-    },
-    {
-     "h": "Blanchard keeps Triple Eight alliance",
-     "t": "BRT will remain a Triple Eight customer in 2027 under a two-to-three-year deal, with both drivers retained and a move from Box Hill to Boronia planned.",
-     "pub": "2026-11-13T02:09:00Z",
-     "move": "New",
-     "links": [
-      {
-       "src": "V8 Sleuth",
-       "url": "https://www.v8sleuth.com.au/blanchards-triple-eight-alliance-to-forge-ahead/"
-      }
-     ]
-    },
-    {
-     "h": "Erebus boss upbeat on charter despite holdout",
-     "t": "Barry Ryan says the amended charter leaves Supercars in a better place, even though Erebus is reported not to have signed it.",
-     "pub": "2026-11-12T23:14:00Z",
-     "move": "Down 4",
-     "links": [
-      {
-       "src": "V8 Sleuth",
-       "url": "https://www.v8sleuth.com.au/ryan-amended-trc-shores-up-supercars-for-next-decade/"
       }
      ]
     }
