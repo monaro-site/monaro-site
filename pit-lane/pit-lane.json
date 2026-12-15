@@ -2,6 +2,68 @@
  "about": "Pit Lane: the day's top 10 Supercars stories. Headlines and summaries are written for Monaro.co.uk; links go to the original stories. Newest day first. A link with \"archived\" points to a saved copy; \"gone\": true means the source removed the story. Only the last 30 days are kept here; older days move to archive.json.",
  "days": [
   {
+   "date": "2026-12-15",
+   "updated": "2026-12-15T07:05:00Z",
+   "stories": [
+    {
+     "h": "Camaro wind tunnel retest approved for January",
+     "t": "Supercars will take a single Camaro back to the US Windshear tunnel in January to check parity, with teams sharing the roughly $500,000 cost through a small cut to appearance money.",
+     "pub": "2026-12-14T19:31:00Z",
+     "move": "New",
+     "links": [
+      {
+       "src": "Speedcafe",
+       "url": "https://speedcafe.com/supercars-news-2026-wind-tunnel-test-parity-chevrolet-camaro-team-18-windshear/"
+      }
+     ]
+    },
+    {
+     "h": "Erebus team principal Tremain joins DJR",
+     "t": "Brad Tremain leaves his Erebus team principal job, months after returning, to become a crew chief at Dick Johnson Racing, the latest key Erebus figure to make the move.",
+     "pub": "2026-12-15T02:25:00Z",
+     "move": "New",
+     "links": [
+      {
+       "src": "Speedcafe",
+       "url": "https://speedcafe.com/supercars-news-2026-dick-johnson-racing-erebus-motorsport-brad-tremain-defection-barry-ryan-story-comments-reaction/"
+      }
+     ]
+    },
+    {
+     "h": "DJR keeps Kostecki's co-driver Hazelwood long-term",
+     "t": "Two-time Bathurst 1000 winner Todd Hazelwood has signed a multi-year deal to keep partnering Brodie Kostecki in the enduros into the next decade.",
+     "pub": "2026-12-14T20:00:00Z",
+     "move": "New",
+     "links": [
+      {
+       "src": "Speedcafe",
+       "url": "https://speedcafe.com/supercars-news-2026-dick-johnson-racing-brodie-kostecki-todd-hazelwood-contract-extension-bathurst-1000/"
+      },
+      {
+       "src": "V8 Sleuth",
+       "url": "https://www.v8sleuth.com.au/hazelwood-locks-in-long-term-deal/"
+      }
+     ]
+    },
+    {
+     "h": "Tickford names four-car Super2 line-up",
+     "t": "Tickford Autosport will chase a third straight Super2 title with Reuben Goodall, Ben Gomersall, Campbell Logan and rookie James Lodge, who replaces champion Nash Morris.",
+     "pub": "2026-12-15T06:00:00Z",
+     "move": "New",
+     "links": [
+      {
+       "src": "V8 Sleuth",
+       "url": "https://www.v8sleuth.com.au/tickford-autosport-confirms-four-pronged-2027-super2-attack/"
+      },
+      {
+       "src": "Speedcafe",
+       "url": "https://speedcafe.com/supercars-news-2026-super2-series-tickford-drivers-james-lodge-nash-morris-replacement-confirmed-2027-details/"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-14",
    "updated": "2026-12-14T07:05:00Z",
    "stories": [
@@ -2170,36 +2232,6 @@
       {
        "src": "Supercars",
        "url": "https://www.supercars.com/news/supercars-news-2026-declan-fraser-premiair-racing-exit-super2-mustang-cup-ta2-nz-reaction"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-11-15",
-   "updated": "2026-11-15T07:15:00Z",
-   "stories": [
-    {
-     "h": "GM sees Camaro momentum building",
-     "t": "GM's Simon McNamara points to De Pasquale and Cooper Murray sharing the Sunday podium at Sandown, the brand's first double podium of 2026, as proof its young driver line-up is paying off.",
-     "pub": "2026-11-14T19:00:00Z",
-     "move": "New",
-     "links": [
-      {
-       "src": "Supercars",
-       "url": "https://www.supercars.com/news/supercars-news-2026-general-motors-chevrolet-drivers-a-grade-simon-mcnamara-cooper-murray-podium"
-      }
-     ]
-    },
-    {
-     "h": "Skaife's 'Golden Child' Commodore to run in Adelaide",
-     "t": "The Holden that won Mark Skaife back-to-back titles and Bathurst 1000s has been refreshed for the Touring Car Legends demonstrations. Owner Peter Xiberras will drive it on the Sunday.",
-     "pub": "2026-11-15T00:19:00Z",
-     "move": "New",
-     "links": [
-      {
-       "src": "Speedcafe",
-       "url": "https://speedcafe.com/supercars-news-2026-adelaide-grand-final-mark-skaife-holden-commodore-golden-child-bathurst-1000-winner/"
       }
      ]
     }
