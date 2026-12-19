@@ -593,7 +593,7 @@ footer .wrap { display: grid; gap: 8px; }
           <div class="race">Mount Panorama</div>
           <div class="mono small" style="color:#c9cbc6">11–14 February · race starts Sat 13 Feb, 6:45pm GMT (Sun 14 Feb, 5:45am AEDT)</div>
           <div class="countdown" id="countdown"></div>
-          <p class="small" style="color:#c9cbc6;margin:8px 0 0">Supercars drivers entered so far: Broc Feeney and Will Brown share a Triple Eight Mustang GT3, and Cam Waters, Chaz Mostert and Thomas Randle drive for Scott Taylor Motorsport.</p>
+          <p class="small" style="color:#c9cbc6;margin:8px 0 0">Supercars drivers entered so far: Broc Feeney and Will Brown share a Triple Eight Mustang GT3, Matt Payne and Kai Allen a Grove Racing Mustang, and Cam Waters, Chaz Mostert and Thomas Randle drive for Scott Taylor Motorsport.</p>
         </div>
         <div class="champ-banner" id="champ-banner"><span class="k">2026 champion</span><b>Broc Feeney</b><span>#88 · Triple Eight · 5,388 pts · 9 wins</span></div>
         <a class="predict-link" href="/predictor/">How the predictor called it →</a>
@@ -1145,6 +1145,20 @@ $("#cal27").innerHTML = `<h3>2027: the calendar is out</h3>
   <p>Fourteen rounds again for the 30th anniversary season. Phillip Island returns as Finals round two in place of Sandown, which moves to August to settle the Sprint Cup. Queensland Raceway drops off, and Darwin hosts the first night race. UK times go up when each round's timetable is published.</p>
   <div class="tbl-wrap"><table><thead><tr><th class="num">Rd</th><th>Event</th><th>Venue</th><th>Dates</th><th>Phase</th><th>Note</th></tr></thead><tbody>${CAL27.map(([r, e, v, d, ph, n]) => `<tr><td class="num">${r}</td><td><b>${e}</b></td><td>${v}</td><td>${d}</td><td><span class="ph${ph === "Finals" ? " fin" : ""}">${ph}</span></td><td class="note">${n}</td></tr>`).join("")}</tbody></table></div>
   <p class="sources">Source: <a href="https://www.supercars.com/news/supercars-news-2027-dates-championship-calendar-schedule-rounds-events" target="_blank" rel="noopener">supercars.com, 2027 championship calendar</a> (4 Nov 2026). Event names shortened; dates are local to each venue. Formats and session times are still to be announced.</p>`;
+
+// 2027 grid so far: confirmed changes only (team or series announcements). Kept by the weekly grid watch.
+const GRID27 = [
+ ["Triple Eight", "Broc Feeney runs #1 as champion", "Number change"],
+ ["Team 18", "Harri Jones replaces David Reynolds", "New driver"],
+ ["Erebus", "Lochie Dalton replaces Jobe Stewart in the #9", "New driver"],
+ ["Erebus", "Jarrod Hughes stays in the #99", "Confirmed"],
+ ["Matt Stone Racing", "Jack Le Brocq and Zach Bates stay", "Unchanged"],
+ ["Dick Johnson Racing", "Rylan Gray stays", "Confirmed"],
+];
+$("#cal27").insertAdjacentHTML("beforeend", `<h3 style="margin-top:20px">2027: the grid so far</h3>
+  <p>Only what teams have announced. Drivers not listed haven't been confirmed for 2027 yet.</p>
+  <div class="tbl-wrap"><table><thead><tr><th>Team</th><th>2027</th><th>Change</th></tr></thead><tbody>${GRID27.map(([t, w, c]) => `<tr><td><b>${t}</b></td><td class="note">${w}</td><td><span class="ph">${c}</span></td></tr>`).join("")}</tbody></table></div>
+  <p class="sources">Sources: <a href="https://www.supercars.com/news/supercars-news-2026-broc-feeney-makes-decision-number-championship-win-triple-eight-revealed" target="_blank" rel="noopener">supercars.com (Feeney #1)</a>, <a href="https://www.supercars.com/news/supercars-news-2026-harri-jones-driver-market-deal-team-18-line-up-contract-matt-payne-david-reynolds-chevrolet" target="_blank" rel="noopener">supercars.com (Harri Jones)</a>, <a href="https://www.v8sleuth.com.au/erebus-promotes-dalton-to-full-time-2027-supercars-seat/" target="_blank" rel="noopener">V8 Sleuth (Dalton)</a>, <a href="https://www.supercars.com/news/supercars-news-2026-jarrod-hughes-erebus-motorsport-contract-announcement-2027-confirmed-driver-market" target="_blank" rel="noopener">supercars.com (Hughes)</a>, <a href="https://www.supercars.com/news/supercars-news-2026-jack-le-brocq-matt-stone-racing-contract-extension-announcement-driver-market-2027-signing" target="_blank" rel="noopener">supercars.com (Le Brocq)</a>, <a href="https://speedcafe.com/supercars-news-2027-driver-market-rylan-gray-dick-johnson-racing-contract-silly-season/" target="_blank" rel="noopener">Speedcafe (Gray)</a>.</p>`);
 
 // Results picker
 const picker = $("#picker");
