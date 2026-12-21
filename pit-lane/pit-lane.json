@@ -2,6 +2,104 @@
  "about": "Pit Lane: the day's top 10 Supercars stories. Headlines and summaries are written for Monaro.co.uk; links go to the original stories. Newest day first. A link with \"archived\" points to a saved copy; \"gone\": true means the source removed the story. Only the last 30 days are kept here; older days move to archive.json.",
  "days": [
   {
+   "date": "2026-12-21",
+   "updated": "2026-12-21T07:05:00Z",
+   "stories": [
+    {
+     "h": "Tickford set to land Bathurst pole engineer Mutsaerts",
+     "t": "Caleb Mutsaerts is leaving Matt Stone Racing and is believed to be joining Tickford to run Thomas Randle's #55 Mustang. He engineered Zach Bates to Bathurst pole and a podium in 2026.",
+     "pub": "2026-12-21T06:05:00Z",
+     "move": "New",
+     "links": [
+      {
+       "src": "V8 Sleuth",
+       "url": "https://www.v8sleuth.com.au/tickford-tipped-to-nab-race-winning-msr-engineer/"
+      }
+     ]
+    },
+    {
+     "h": "Erebus moves for Bathurst podium man Aaron Seton",
+     "t": "Aaron Seton, third at Bathurst with MSR's Zach Bates, is expected to co-drive for Erebus in the 2027 Enduro Cup. Erebus needs new co-drivers after promoting Jarrod Hughes and Lochie Dalton to full-time seats.",
+     "pub": "2026-12-21T04:59:00Z",
+     "move": "New",
+     "links": [
+      {
+       "src": "V8 Sleuth",
+       "url": "https://www.v8sleuth.com.au/erebus-set-to-snap-up-seton-for-enduros/"
+      }
+     ]
+    },
+    {
+     "h": "Rylan Gray learned of DJR exit minutes before announcement",
+     "t": "Gray, 20, says he was told on holiday in South Africa about ten minutes before DJR announced David Reynolds as his replacement. He says he is already looking at what comes next.",
+     "pub": "2026-12-21T00:33:00Z",
+     "move": "New",
+     "links": [
+      {
+       "src": "Speedcafe",
+       "url": "https://speedcafe.com/supercars-news-2026-rylan-gray-exclusive-interview-reaction-dick-johnson-racing-decision-axing-replacement-david-reynolds/"
+      }
+     ]
+    },
+    {
+     "h": "Bathurst raises Skyline wall after Grove's airborne crash",
+     "t": "Bathurst Regional Council has raised the concrete barrier on the left at Skyline. It follows Stephen Grove's Mercedes being launched almost over the wall at the 2025 Bathurst 12 Hour.",
+     "pub": "2026-12-21T02:12:00Z",
+     "move": "New",
+     "links": [
+      {
+       "src": "Speedcafe",
+       "url": "https://speedcafe.com/motorsport-news-bathurst-mount-panorama-track-works-barrier-crash-airborne-stephen-grove-ben-fry/"
+      },
+      {
+       "src": "V8 Sleuth",
+       "url": "https://www.v8sleuth.com.au/skyline-wall-raised-in-vital-bathurst-safety-upgrade/"
+      }
+     ]
+    },
+    {
+     "h": "Supercars claims audience growth across 2026",
+     "t": "Supercars reports 1.68 million attendance across 14 rounds, up 2.59 per cent, and a 24 per cent rise in Seven's average free-to-air audience, though one fewer round was shown free-to-air.",
+     "pub": "2026-12-20T19:00:00Z",
+     "move": "New",
+     "links": [
+      {
+       "src": "Speedcafe",
+       "url": "https://speedcafe.com/supercars-news-2026-attendance-tv-ratings-audience-digital-social-media-growth-barclay-nettlefold/"
+      }
+     ]
+    },
+    {
+     "h": "Support card news: GR Cup to 2030, Mustang Cup joins",
+     "t": "Toyota has extended the GR Cup as a Supercars support series to at least 2030. The Motorcraft Mustang Cup will open its 2027 season at Symmons Plains, its first Supercars event.",
+     "pub": "2026-12-21T04:25:00Z",
+     "move": "New",
+     "links": [
+      {
+       "src": "V8 Sleuth",
+       "url": "https://www.v8sleuth.com.au/toyota-locks-in-new-multi-year-deal/",
+       "label": "GR Cup"
+      },
+      {
+       "src": "Speedcafe",
+       "url": "https://speedcafe.com/supercars-news-2026-toyota-australia-gazoo-racing-gr-cup-contract-extension-details-support-category/",
+       "label": "GR Cup"
+      },
+      {
+       "src": "V8 Sleuth",
+       "url": "https://www.v8sleuth.com.au/mustang-cup-secures-supercars-support-debut/",
+       "label": "Mustang Cup"
+      },
+      {
+       "src": "Speedcafe",
+       "url": "https://speedcafe.com/supercars-news-2026-motorcraft-mustang-cup-calendar-confirmed-2027-details-events/",
+       "label": "Mustang Cup"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-20",
    "updated": "2026-12-20T07:05:00Z",
    "stories": [
@@ -1870,48 +1968,6 @@
       {
        "src": "Speedcafe",
        "url": "https://speedcafe.com/supercars-news-jamie-whincup-reaction-international-expansion-trc-negotiations-response-triple-eight/"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "updated": "2026-11-21T07:15:00Z",
-   "stories": [
-    {
-     "h": "Harri Jones hungry for a full-time seat",
-     "t": "The three-time Carrera Cup champion, linked to David Reynolds' Team 18 drive, would not discuss the speculation but says a full-time Supercars seat is his goal. Reynolds still awaits word on 2027.",
-     "pub": "2026-11-20T19:00:00Z",
-     "move": "New",
-     "links": [
-      {
-       "src": "Supercars",
-       "url": "https://www.supercars.com/news/supercars-news-2026-harri-jones-speculations-driver-market-future-team-18-david-reynolds-porsche-champion"
-      }
-     ]
-    },
-    {
-     "h": "De Pasquale not looking beyond 2027 yet",
-     "t": "Contracted to Team 18 until the end of next year, De Pasquale says he has given little thought to what comes after, and overseas options are not a priority.",
-     "pub": "2026-11-20T19:39:00Z",
-     "move": "New",
-     "links": [
-      {
-       "src": "V8 Sleuth",
-       "url": "https://www.v8sleuth.com.au/where-de-pasquale-stands-on-supercars-future/"
-      }
-     ]
-    },
-    {
-     "h": "PremiAir surprised by Murray's quick impact",
-     "t": "Owner Peter Xiberras says Cooper Murray was the team's top pick under Roland Dane's guidance, but he did not expect a podium so soon. Murray's best result at Erebus this year was ninth.",
-     "pub": "2026-11-20T21:55:00Z",
-     "move": "New",
-     "links": [
-      {
-       "src": "Speedcafe",
-       "url": "https://speedcafe.com/supercars-news-2026-cooper-murray-premiair-racing-peter-xiberras-roland-dane-podium-reaction-interview/"
       }
      ]
     }
