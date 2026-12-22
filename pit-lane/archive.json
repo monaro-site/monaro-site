@@ -2,6 +2,24 @@
  "about": "Pit Lane days older than 30 days, newest first. Same format as pit-lane.json. The archive page reads both files.",
  "days": [
   {
+   "date": "2026-11-22",
+   "updated": "2026-11-22T07:15:00Z",
+   "stories": [
+    {
+     "h": "Whincup open to overseas rounds, with a condition",
+     "t": "The Triple Eight boss welcomes Supercars' plans to race abroad under the new charter, but wants the 14 home rounds sold out and maximised first.",
+     "pub": "2026-11-21T23:55:00Z",
+     "move": "New",
+     "links": [
+      {
+       "src": "Speedcafe",
+       "url": "https://speedcafe.com/supercars-news-jamie-whincup-reaction-international-expansion-trc-negotiations-response-triple-eight/"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-11-21",
    "updated": "2026-11-21T07:15:00Z",
    "stories": [
